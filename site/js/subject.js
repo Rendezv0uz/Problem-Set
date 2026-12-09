@@ -5,20 +5,20 @@ function renderSubjectTabs(groups, activeId) {
 }
 
 function examRow(exam, test, sourceName) {
-  const title = `${sourceName} ${test.name} ปี ${exam.year}`;
+  const title = t('subject.examTitle', { source: sourceName, test: test.name, year: exam.year });
   const actions = exam.file
     ? `
-      <a class="btn btn-soft btn-sm" href="${exam.file}" target="_blank" rel="noopener">${icon('external', 'icon-sm')} เปิดดู</a>
-      <a class="btn btn-primary btn-sm" href="${exam.file}" download>${icon('download', 'icon-sm')} ดาวน์โหลด</a>
-      ${exam.answerFile ? `<a class="btn btn-ghost-dark btn-sm" href="${exam.answerFile}" target="_blank" rel="noopener">เฉลย</a>` : ''}`
-    : '<span class="badge badge-muted">ยังไม่มีไฟล์</span>';
+      <a class="btn btn-soft btn-sm" href="${exam.file}" target="_blank" rel="noopener">${icon('external', 'icon-sm')} ${t('subject.view')}</a>
+      <a class="btn btn-primary btn-sm" href="${exam.file}" download>${icon('download', 'icon-sm')} ${t('subject.download')}</a>
+      ${exam.answerFile ? `<a class="btn btn-ghost-dark btn-sm" href="${exam.answerFile}" target="_blank" rel="noopener">${t('subject.answers')}</a>` : ''}`
+    : `<span class="badge badge-muted">${t('subject.noFile')}</span>`;
 
   return `
     <li class="exam-row">
       <span class="exam-year">${exam.year}</span>
       <span class="exam-info">
         <strong>${escapeHtml(title)}</strong>
-        <span class="muted">${icon('file', 'icon-sm')} ${exam.questions ? `${exam.questions} ข้อ` : 'ไม่ระบุจำนวนข้อ'}</span>
+        <span class="muted">${icon('file', 'icon-sm')} ${exam.questions ? t('subject.questions', { n: exam.questions }) : t('subject.noCount')}</span>
       </span>
       <span class="exam-actions">${actions}</span>
     </li>`;
@@ -34,15 +34,15 @@ function examRow(exam, test, sourceName) {
   renderSubjectTabs(groups, group?.id);
 
   if (!group) {
-    document.getElementById('subject-name').textContent = 'ไม่พบวิชานี้';
-    document.getElementById('crumb-name').textContent = 'ไม่พบวิชา';
-    list.innerHTML = '<li class="empty-state"><p>ไม่พบวิชาที่เลือก ลองเลือกวิชาจากแถบด้านบน</p></li>';
+    document.getElementById('subject-name').textContent = t('subject.notFound');
+    document.getElementById('crumb-name').textContent = t('subject.notFoundCrumb');
+    list.innerHTML = `<li class="empty-state"><p>${t('subject.notFoundText')}</p></li>`;
     document.getElementById('create-link').hidden = true;
     document.getElementById('practice-link').hidden = true;
     return;
   }
 
-  document.title = `${group.name} | คลังข้อสอบ`;
+  document.title = t('title.suffix', { name: group.name });
   document.getElementById('subject-name').textContent = group.name;
   document.getElementById('subject-desc').textContent = group.description;
   document.getElementById('crumb-name').textContent = group.name;
@@ -72,7 +72,7 @@ function examRow(exam, test, sourceName) {
           const exams = examsPerTest[group.tests.indexOf(test)];
           const rows = exams.length
             ? exams.map((exam) => examRow(exam, test, sourceName(exam.source))).join('')
-            : '<li class="empty-state"><p>ยังไม่มีข้อสอบฉบับเต็มสำหรับข้อสอบนี้</p></li>';
+            : `<li class="empty-state"><p>${t('subject.noExams')}</p></li>`;
           const title = showTitles
             ? `<li class="exam-group-title"><h3>${escapeHtml(test.name)}</h3><span class="muted">${escapeHtml(test.description || '')}</span></li>`
             : '';
@@ -107,7 +107,7 @@ function renderTestTabs(group, activeTest) {
     const href = id ? `subject.html?s=${group.id}&t=${id}` : `subject.html?s=${group.id}`;
     return `<a class="tab ${active ? 'is-active' : ''}" href="${href}" data-test="${id}" ${active ? 'aria-current="true"' : ''}>${escapeHtml(name)}</a>`;
   };
-  bar.innerHTML = tab('', 'ทั้งหมด') + group.tests.map((t) => tab(t.id, t.name)).join('');
+  bar.innerHTML = tab('', t('subject.all')) + group.tests.map((t) => tab(t.id, t.name)).join('');
   // With many tests the bar scrolls sideways; keep the picked one in view.
   bar.querySelector('.is-active')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 }

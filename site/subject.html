@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ข้อสอบรายวิชา | คลังข้อสอบ</title>
-  <meta name="description" content="ข้อสอบ A-Level ฉบับเต็ม แยกตามปี เปิดดูและดาวน์โหลด PDF ได้">
+  <title data-i18n="title.subject">ข้อสอบรายวิชา | คลังข้อสอบ</title>
+  <meta name="description" content="ข้อสอบ A-Level ฉบับเต็ม แยกตามปี เปิดดูและดาวน์โหลด PDF ได้" data-i18n-attr="content:desc.subject">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,15 +17,15 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <nav class="crumbs" aria-label="เส้นทาง">
-          <a href="index.html">หน้าแรก</a>
+        <nav class="crumbs" aria-label="เส้นทาง" data-i18n-attr="aria-label:nav.crumbs">
+          <a href="index.html" data-i18n="nav.home">หน้าแรก</a>
           <span aria-hidden="true">/</span>
-          <span id="crumb-name">วิชา</span>
+          <span id="crumb-name" data-i18n="subject.crumb">วิชา</span>
         </nav>
         <div class="page-hero-row">
           <span class="page-hero-icon" id="subject-icon"></span>
           <div>
-            <h1 id="subject-name">กำลังโหลด…</h1>
+            <h1 id="subject-name" data-i18n="common.loading">กำลังโหลด…</h1>
             <p class="lead" id="subject-desc"></p>
           </div>
         </div>
@@ -33,16 +33,16 @@
     </section>
 
     <div class="container">
-      <nav class="tabs" id="subject-tabs" aria-label="เลือกวิชา"></nav>
-      <nav class="tabs tabs-sub" id="test-tabs" aria-label="เลือกประเภทข้อสอบ" hidden></nav>
+      <nav class="tabs" id="subject-tabs" aria-label="เลือกวิชา" data-i18n-attr="aria-label:subject.tabs"></nav>
+      <nav class="tabs tabs-sub" id="test-tabs" aria-label="เลือกประเภทข้อสอบ" data-i18n-attr="aria-label:subject.testTabs" hidden></nav>
     </div>
 
     <section class="section container" aria-labelledby="exam-title">
       <div class="section-head">
-        <h2 class="section-title" id="exam-title">ข้อสอบฉบับเต็ม</h2>
+        <h2 class="section-title" id="exam-title" data-i18n="subject.fullExams">ข้อสอบฉบับเต็ม</h2>
         <div class="head-actions">
-          <a class="btn btn-primary" id="practice-link" href="online.html">ฝึกทำออนไลน์</a>
-          <a class="btn btn-soft" id="create-link" href="create.html">สร้างชุดข้อสอบวิชานี้</a>
+          <a class="btn btn-primary" id="practice-link" href="online.html" data-i18n="nav.online">ฝึกทำออนไลน์</a>
+          <a class="btn btn-soft" id="create-link" href="create.html" data-i18n="subject.createSet">สร้างชุดข้อสอบวิชานี้</a>
         </div>
       </div>
       <ul class="exam-list" id="exam-list">
@@ -53,6 +53,12 @@
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/lang/th.js"></script>
+
+  <script src="js/lang/en.js"></script>
+
+  <script src="js/i18n.js"></script>
 
   <script src="js/data.js"></script>
   <script src="js/common.js"></script>

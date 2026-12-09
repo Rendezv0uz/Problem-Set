@@ -72,12 +72,12 @@ const Store = {
 
 const Layout = (() => {
   const NAV = [
-    { id: 'home', href: 'index.html', label: 'หน้าแรก' },
-    { id: 'exams', href: 'exams.html', label: 'ข้อสอบ' },
-    { id: 'subject', label: 'วิชา', dropdown: true },
-    { id: 'online', href: 'online.html', label: 'ฝึกทำออนไลน์' },
-    { id: 'create', href: 'create.html', label: 'สร้างชุดข้อสอบ' },
-    { id: 'about', href: 'about.html', label: 'เกี่ยวกับเรา' },
+    { id: 'home', href: 'index.html', label: t('nav.home') },
+    { id: 'exams', href: 'exams.html', label: t('nav.exams') },
+    { id: 'subject', label: t('nav.subjects'), dropdown: true },
+    { id: 'online', href: 'online.html', label: t('nav.online') },
+    { id: 'create', href: 'create.html', label: t('nav.create') },
+    { id: 'about', href: 'about.html', label: t('nav.about') },
   ];
 
   function headerHtml(active, subjects) {
@@ -101,32 +101,37 @@ const Layout = (() => {
       <div class="container nav-bar">
         <a class="brand" href="index.html">
           <span class="brand-mark">${icon('book')}</span>
-          <span class="brand-name">คลังข้อสอบ</span>
+          <span class="brand-name">${t('brand')}</span>
         </a>
-        <button type="button" class="nav-toggle" aria-label="เปิดเมนู" aria-expanded="false">${icon('menu')}</button>
-        <nav class="nav" aria-label="เมนูหลัก">${links}</nav>
+        <nav class="nav" aria-label="${t('nav.main')}">${links}</nav>
+        <div class="lang-switch" role="group" aria-label="${t('lang.label')}">
+          ${I18n.supported
+            .map((code) => `<button type="button" class="lang-btn ${code === I18n.lang ? 'is-active' : ''}" data-lang="${code}" lang="${code}" aria-pressed="${code === I18n.lang}">${code.toUpperCase()}</button>`)
+            .join('<span class="lang-sep" aria-hidden="true">|</span>')}
+        </div>
+        <button type="button" class="nav-toggle" aria-label="${t('nav.open')}" aria-expanded="false">${icon('menu')}</button>
       </div>`;
   }
 
   function footerHtml() {
-    const year = new Date().getFullYear() + 543;
+    const year = new Date().getFullYear() + (I18n.lang === 'th' ? 543 : 0);
     return `
       <div class="container footer-inner">
         <div class="footer-brand">
           <span class="brand-mark">${icon('book')}</span>
           <div>
-            <strong>คลังข้อสอบ</strong>
-            <p>โค้ชเตรียมสอบ A-Level ฝึกจากข้อสอบจริง แล้วรู้ว่าควรพัฒนาตรงไหน</p>
+            <strong>${t('brand')}</strong>
+            <p>${t('footer.tagline')}</p>
           </div>
         </div>
-        <nav class="footer-links" aria-label="ลิงก์ท้ายเว็บ">
-          <a href="index.html">หน้าแรก</a>
-          <a href="exams.html">ข้อสอบ</a>
-          <a href="online.html">ฝึกทำออนไลน์</a>
-          <a href="create.html">สร้างชุดข้อสอบ</a>
-          <a href="about.html">เกี่ยวกับเรา</a>
+        <nav class="footer-links" aria-label="${t('footer.links')}">
+          <a href="index.html">${t('nav.home')}</a>
+          <a href="exams.html">${t('nav.exams')}</a>
+          <a href="online.html">${t('nav.online')}</a>
+          <a href="create.html">${t('nav.create')}</a>
+          <a href="about.html">${t('nav.about')}</a>
         </nav>
-        <p class="footer-copy">© ${year} คลังข้อสอบ · ลิขสิทธิ์ข้อสอบเป็นของหน่วยงานผู้จัดสอบ</p>
+        <p class="footer-copy">${t('footer.copy', { year })}</p>
       </div>`;
   }
 
@@ -139,7 +144,7 @@ const Layout = (() => {
     toggle.addEventListener('click', () => {
       const open = header.classList.toggle('nav-open');
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'ปิดเมนู' : 'เปิดเมนู');
+      toggle.setAttribute('aria-label', open ? t('nav.close') : t('nav.open'));
       toggle.innerHTML = icon(open ? 'close' : 'menu');
     });
 
@@ -166,6 +171,10 @@ const Layout = (() => {
     nav.addEventListener('click', (event) => {
       if (event.target.closest('a')) header.classList.remove('nav-open');
     });
+
+    header.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => I18n.set(btn.dataset.lang));
+    });
   }
 
   async function init(active) {
@@ -190,8 +199,8 @@ const Layout = (() => {
 function showError(container, message) {
   container.innerHTML = `
     <div class="empty-state">
-      <p><strong>เกิดข้อผิดพลาด</strong></p>
+      <p><strong>${t('error.title')}</strong></p>
       <p>${escapeHtml(message)}</p>
-      <p class="muted">ถ้าเปิดไฟล์จากเครื่องโดยตรง ให้เปิดผ่าน Live Server หรือเว็บเซิร์ฟเวอร์แทน</p>
+      <p class="muted">${t('error.localHint')}</p>
     </div>`;
 }

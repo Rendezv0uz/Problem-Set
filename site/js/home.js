@@ -16,7 +16,7 @@ function renderDream(data, subjectIds, uniId, facultyId) {
     result.innerHTML = `
       <div class="dream-empty">
         ${icon('university', 'icon-lg')}
-        <p>${uni ? 'เลือกคณะ / สาขา เพื่อดูสัดส่วนคะแนน' : 'เลือกมหาวิทยาลัยในฝันของคุณ เพื่อดูสัดส่วนคะแนนที่ใช้ยื่น'}</p>
+        <p>${uni ? t('dream.emptyFaculty') : t('dream.emptyUni')}</p>
       </div>`;
     return;
   }
@@ -30,7 +30,7 @@ function renderDream(data, subjectIds, uniId, facultyId) {
     .map((w, i) => {
       const label = data.exams[w.exam] || w.exam;
       const practice = subjectIds.includes(w.exam)
-        ? `<a class="weight-link" href="subject.html?s=${w.exam}">ฝึกทำ ${icon('chevronRight', 'icon-sm')}</a>`
+        ? `<a class="weight-link" href="subject.html?s=${w.exam}">${t('dream.practice')} ${icon('chevronRight', 'icon-sm')}</a>`
         : '';
       return `
         <li class="weight-row">
@@ -43,8 +43,8 @@ function renderDream(data, subjectIds, uniId, facultyId) {
     .join('');
 
   const badge = faculty.verified
-    ? `<span class="badge badge-ok">${icon('check', 'icon-sm')} ตรวจสอบแล้ว</span>`
-    : '<span class="badge badge-warn">ข้อมูลตัวอย่าง</span>';
+    ? `<span class="badge badge-ok">${icon('check', 'icon-sm')} ${t('dream.verified')}</span>`
+    : `<span class="badge badge-warn">${t('dream.sample')}</span>`;
 
   result.innerHTML = `
     <div class="dream-head">
@@ -55,9 +55,9 @@ function renderDream(data, subjectIds, uniId, facultyId) {
       </div>
       ${badge}
     </div>
-    <div class="stack-bar" role="img" aria-label="สัดส่วนคะแนน">${segments}</div>
+    <div class="stack-bar" role="img" aria-label="${t('dream.barAria')}">${segments}</div>
     <ul class="weight-list">${rows}</ul>
-    <p class="dream-note">ที่มา: ${escapeHtml(faculty.source)}${total !== 100 ? ` · รวม ${total}%` : ''}</p>`;
+    <p class="dream-note">${t('dream.source', { source: escapeHtml(faculty.source) })}${total !== 100 ? ` · ${t('dream.total', { total })}` : ''}</p>`;
 }
 
 async function initDream(subjects) {
@@ -81,13 +81,13 @@ async function initDream(subjects) {
   function fillFaculties() {
     const uni = data.universities.find((u) => u.id === uniId);
     if (!uni) {
-      facultySelect.innerHTML = optionList([], 'เลือกมหาวิทยาลัยก่อน', '');
+      facultySelect.innerHTML = optionList([], t('dream.pickUniFirst'), '');
       facultySelect.disabled = true;
       facultyId = '';
       return;
     }
     if (!uni.faculties.some((f) => f.id === facultyId)) facultyId = '';
-    facultySelect.innerHTML = optionList(uni.faculties, 'เลือกคณะ / สาขา', facultyId);
+    facultySelect.innerHTML = optionList(uni.faculties, t('dream.pickFaculty'), facultyId);
     facultySelect.disabled = false;
   }
 
@@ -96,7 +96,7 @@ async function initDream(subjects) {
     renderDream(data, subjectIds, uniId, facultyId);
   }
 
-  uniSelect.innerHTML = optionList(data.universities, 'เลือกมหาวิทยาลัย', uniId);
+  uniSelect.innerHTML = optionList(data.universities, t('dream.pickUni'), uniId);
   fillFaculties();
   renderDream(data, subjectIds, uniId, facultyId);
 

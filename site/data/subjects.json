@@ -6,91 +6,113 @@
     },
     {
       "id": "tms",
-      "name": "สมาคมคณิตศาสตร์ ม.ปลาย"
+      "name": "สมาคมคณิตศาสตร์ ม.ปลาย",
+      "name_en": "Math Association (upper secondary)"
     }
   ],
   "groups": [
     {
       "id": "math",
       "name": "คณิตศาสตร์",
+      "name_en": "Mathematics",
       "description": "ข้อสอบคณิตศาสตร์ทุกสนาม ใช้หัวข้อชุดเดียวกัน",
+      "description_en": "Every math exam, sharing one topic list",
       "icon": "calculator",
       "topics": [
         {
           "id": "set",
-          "name": "เซต"
+          "name": "เซต",
+          "name_en": "Sets"
         },
         {
           "id": "relation",
-          "name": "ความสัมพันธ์"
+          "name": "ความสัมพันธ์",
+          "name_en": "Relations"
         },
         {
           "id": "logic",
-          "name": "ตรรกศาสตร์"
+          "name": "ตรรกศาสตร์",
+          "name_en": "Logic"
         },
         {
           "id": "function",
-          "name": "ฟังก์ชัน"
+          "name": "ฟังก์ชัน",
+          "name_en": "Functions"
         },
         {
           "id": "exponent",
-          "name": "เลขยกกำลัง"
+          "name": "เลขยกกำลัง",
+          "name_en": "Exponents"
         },
         {
           "id": "logarithm",
-          "name": "ลอการิทึม"
+          "name": "ลอการิทึม",
+          "name_en": "Logarithms"
         },
         {
           "id": "polynomial",
-          "name": "พหุนาม"
+          "name": "พหุนาม",
+          "name_en": "Polynomials"
         },
         {
           "id": "complex",
-          "name": "จำนวนเชิงซ้อน"
+          "name": "จำนวนเชิงซ้อน",
+          "name_en": "Complex numbers"
         },
         {
           "id": "sequence",
-          "name": "ลำดับและอนุกรม"
+          "name": "ลำดับและอนุกรม",
+          "name_en": "Sequences and series"
         },
         {
           "id": "trigonometry",
-          "name": "ตรีโกณมิติ"
+          "name": "ตรีโกณมิติ",
+          "name_en": "Trigonometry"
         },
         {
           "id": "vector",
-          "name": "เวกเตอร์"
+          "name": "เวกเตอร์",
+          "name_en": "Vectors"
         },
         {
           "id": "matrix",
-          "name": "เมทริกซ์"
+          "name": "เมทริกซ์",
+          "name_en": "Matrices"
         },
         {
           "id": "conic",
-          "name": "ภาคตัดกรวย"
+          "name": "ภาคตัดกรวย",
+          "name_en": "Conic sections"
         },
         {
           "id": "limit",
-          "name": "ลิมิต"
+          "name": "ลิมิต",
+          "name_en": "Limits"
         },
         {
           "id": "derivative",
-          "name": "อนุพันธ์"
+          "name": "อนุพันธ์",
+          "name_en": "Derivatives"
         },
         {
           "id": "integral",
-          "name": "ปริพันธ์"
+          "name": "ปริพันธ์",
+          "name_en": "Integrals"
         },
         {
           "id": "counting",
-          "name": "การนับ"
+          "name": "การนับ",
+          "name_en": "Counting"
         },
         {
           "id": "probability",
-          "name": "ความน่าจะเป็น"
+          "name": "ความน่าจะเป็น",
+          "name_en": "Probability"
         },
         {
           "id": "statistics",
-          "name": "สถิติ"
+          "name": "สถิติ",
+          "name_en": "Statistics"
         }
       ]
     }
@@ -99,129 +121,162 @@
     {
       "id": "math1",
       "name": "คณิตศาสตร์ประยุกต์ 1",
+      "name_en": "Applied Math 1",
       "description": "ข้อสอบคณิตศาสตร์ประยุกต์ 1 (คณิตศาสตร์พื้นฐาน + เพิ่มเติม)",
+      "description_en": "Applied Mathematics 1 (core + advanced math)",
       "icon": "calculator",
       "group": "math"
     },
     {
       "id": "math2",
       "name": "คณิตศาสตร์ประยุกต์ 2",
+      "name_en": "Applied Math 2",
       "description": "ข้อสอบคณิตศาสตร์ประยุกต์ 2 (คณิตศาสตร์พื้นฐาน)",
+      "description_en": "Applied Mathematics 2 (core math)",
       "icon": "sigma",
       "group": "math"
     },
     {
       "id": "physics",
       "name": "ฟิสิกส์",
+      "name_en": "Physics",
       "description": "ข้อสอบฟิสิกส์ครบทุกบท พร้อมเฉลย",
+      "description_en": "Physics papers covering every chapter, with answers",
       "icon": "atom",
       "topics": [
         {
           "id": "mechanics",
-          "name": "กลศาสตร์"
+          "name": "กลศาสตร์",
+          "name_en": "Mechanics"
         },
         {
           "id": "shm",
-          "name": "การเคลื่อนที่แบบฮาร์มอนิกอย่างง่าย"
+          "name": "การเคลื่อนที่แบบฮาร์มอนิกอย่างง่าย",
+          "name_en": "Simple harmonic motion"
         },
         {
           "id": "fluids",
-          "name": "ของไหล"
+          "name": "ของไหล",
+          "name_en": "Fluids"
         },
         {
           "id": "elasticity",
-          "name": "สภาพยืดหยุ่น"
+          "name": "สภาพยืดหยุ่น",
+          "name_en": "Elasticity"
         },
         {
           "id": "waves",
-          "name": "คลื่นและเสียง"
+          "name": "คลื่นและเสียง",
+          "name_en": "Waves and sound"
         },
         {
           "id": "optics",
-          "name": "แสงเชิงรังสี"
+          "name": "แสงเชิงรังสี",
+          "name_en": "Geometric optics"
         },
         {
           "id": "electricity",
-          "name": "ไฟฟ้า"
+          "name": "ไฟฟ้า",
+          "name_en": "Electricity"
         },
         {
           "id": "magnetism",
-          "name": "แม่เหล็กไฟฟ้า"
+          "name": "แม่เหล็กไฟฟ้า",
+          "name_en": "Electromagnetism"
         },
         {
           "id": "thermal",
-          "name": "ความร้อนและแก๊ส"
+          "name": "ความร้อนและแก๊ส",
+          "name_en": "Heat and gases"
         },
         {
           "id": "modern",
-          "name": "ฟิสิกส์ยุคใหม่"
+          "name": "ฟิสิกส์ยุคใหม่",
+          "name_en": "Modern physics"
         }
       ]
     },
     {
       "id": "chemistry",
       "name": "เคมี",
+      "name_en": "Chemistry",
       "description": "ข้อสอบเคมีครบทุกหัวข้อ",
+      "description_en": "Chemistry papers covering every topic",
       "icon": "flask",
       "topics": [
         {
           "id": "atom",
-          "name": "อะตอมและตารางธาตุ"
+          "name": "อะตอมและตารางธาตุ",
+          "name_en": "Atoms and the periodic table"
         },
         {
           "id": "stoichiometry",
-          "name": "ปริมาณสารสัมพันธ์"
+          "name": "ปริมาณสารสัมพันธ์",
+          "name_en": "Stoichiometry"
         },
         {
           "id": "bonding",
-          "name": "พันธะเคมี"
+          "name": "พันธะเคมี",
+          "name_en": "Chemical bonding"
         },
         {
           "id": "gas",
-          "name": "แก๊ส"
+          "name": "แก๊ส",
+          "name_en": "Gases"
         },
         {
           "id": "acid-base",
-          "name": "กรด-เบส"
+          "name": "กรด-เบส",
+          "name_en": "Acids and bases"
         },
         {
           "id": "organic",
-          "name": "เคมีอินทรีย์"
+          "name": "เคมีอินทรีย์",
+          "name_en": "Organic chemistry"
         }
       ]
     },
     {
       "id": "biology",
       "name": "ชีววิทยา",
+      "name_en": "Biology",
       "description": "ข้อสอบชีววิทยาและแนวข้อสอบ",
+      "description_en": "Biology papers and practice questions",
       "icon": "dna",
       "topics": [
         {
           "id": "cell",
-          "name": "เซลล์"
+          "name": "เซลล์",
+          "name_en": "Cells"
         },
         {
           "id": "genetics",
-          "name": "พันธุศาสตร์"
+          "name": "พันธุศาสตร์",
+          "name_en": "Genetics"
         },
         {
           "id": "ecology",
-          "name": "นิเวศวิทยา"
+          "name": "นิเวศวิทยา",
+          "name_en": "Ecology"
         },
         {
           "id": "plant",
-          "name": "พืช"
+          "name": "พืช",
+          "name_en": "Plants"
         },
         {
           "id": "human",
-          "name": "ร่างกายมนุษย์"
+          "name": "ร่างกายมนุษย์",
+          "name_en": "Human body"
         }
       ]
     },
     {
       "id": "english",
       "name": "ภาษาอังกฤษ",
+      "name_en": "English",
       "description": "ข้อสอบภาษาอังกฤษทุกพาร์ต",
+      "description_en": "English papers, every part",
       "icon": "language",
       "topics": [
         {
@@ -245,7 +300,9 @@
     {
       "id": "tmsmath",
       "name": "คณิตศาสตร์ (สมาคม)",
+      "name_en": "Math (Math Association)",
       "description": "ข้อสอบคณิตศาสตร์สมาคมคณิตศาสตร์แห่งประเทศไทย ระดับมัธยมศึกษาตอนปลาย",
+      "description_en": "Upper-secondary math exams from the Mathematical Association of Thailand",
       "icon": "sigma",
       "group": "math"
     }

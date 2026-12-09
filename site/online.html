@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ฝึกทำโจทย์ออนไลน์ | คลังข้อสอบ</title>
-  <meta name="description" content="เลือกวิชาและหัวข้อได้หลายอย่างพร้อมกัน แล้วฝึกทำโจทย์ออนไลน์ไม่จำกัดข้อ ตอบผิดลองใหม่ได้เรื่อย ๆ">
+  <title data-i18n="title.online">ฝึกทำโจทย์ออนไลน์ | คลังข้อสอบ</title>
+  <meta name="description" content="เลือกวิชาและหัวข้อได้หลายอย่างพร้อมกัน แล้วฝึกทำโจทย์ออนไลน์ไม่จำกัดข้อ ตอบผิดลองใหม่ได้เรื่อย ๆ" data-i18n-attr="content:desc.online">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,41 +18,41 @@
   <main>
     <section class="page-hero page-hero-compact">
       <div class="container">
-        <nav class="crumbs" aria-label="เส้นทาง">
-          <a href="index.html">หน้าแรก</a>
+        <nav class="crumbs" aria-label="เส้นทาง" data-i18n-attr="aria-label:nav.crumbs">
+          <a href="index.html" data-i18n="nav.home">หน้าแรก</a>
           <span aria-hidden="true">/</span>
-          <span>ฝึกทำโจทย์ออนไลน์</span>
+          <span data-i18n="online.title">ฝึกทำโจทย์ออนไลน์</span>
         </nav>
-        <h1>ฝึกทำโจทย์ออนไลน์</h1>
-        <p class="lead">เลือกวิชาและหัวข้อได้หลายอย่างพร้อมกัน แล้วทำโจทย์ได้ไม่จำกัดข้อ ตอบผิดก็ลองใหม่ได้เรื่อย ๆ</p>
+        <h1 data-i18n="online.title">ฝึกทำโจทย์ออนไลน์</h1>
+        <p class="lead" data-i18n="online.lead">เลือกวิชาและหัวข้อได้หลายอย่างพร้อมกัน แล้วทำโจทย์ได้ไม่จำกัดข้อ ตอบผิดก็ลองใหม่ได้เรื่อย ๆ</p>
       </div>
     </section>
 
     <section class="section container" id="setup-view">
       <form class="builder-panel practice-setup" id="filter-form" onsubmit="return false">
-        <h2 class="setup-title">เลือกสิ่งที่อยากฝึก</h2>
+        <h2 class="setup-title" data-i18n="online.setup">เลือกสิ่งที่อยากฝึก</h2>
 
         <div class="field">
-          <span class="field-label">วิชา <span class="muted">(เลือกได้หลายวิชา)</span></span>
+          <span class="field-label"><span data-i18n="field.subject">วิชา</span> <span class="muted" data-i18n="field.multiSubject">(เลือกได้หลายวิชา)</span></span>
           <div class="chip-group" id="subject-group"></div>
         </div>
 
         <div class="field" id="topics-field" hidden>
-          <span class="field-label">หัวข้อ</span>
+          <span class="field-label" data-i18n="field.topics">หัวข้อ</span>
           <div class="topic-blocks" id="topic-blocks"></div>
         </div>
 
         <div class="field" id="test-field" hidden>
-          <span class="field-label">ข้อสอบ <span class="muted">(เลือกได้หลายสนาม)</span></span>
+          <span class="field-label"><span data-i18n="field.exam">ข้อสอบ</span> <span class="muted" data-i18n="field.multiExam">(เลือกได้หลายสนาม)</span></span>
           <div class="chip-group" id="test-group"></div>
         </div>
 
         <div class="field" id="year-field" hidden>
-          <span class="field-label">ช่วงปี</span>
+          <span class="field-label" data-i18n="field.years">ช่วงปี</span>
           <div class="range-row">
-            <select id="year-from" aria-label="ตั้งแต่ปี"></select>
-            <span>ถึง</span>
-            <select id="year-to" aria-label="ถึงปี"></select>
+            <select id="year-from" aria-label="ตั้งแต่ปี" data-i18n-attr="aria-label:field.yearFrom"></select>
+            <span data-i18n="field.to">ถึง</span>
+            <select id="year-to" aria-label="ถึงปี" data-i18n-attr="aria-label:field.yearTo"></select>
           </div>
         </div>
 
@@ -60,13 +60,13 @@
           <label class="switch">
             <input type="checkbox" id="hide-solved">
             <span class="switch-ui" aria-hidden="true"></span>
-            <span>ซ่อนข้อที่ทำถูกแล้ว</span>
+            <span data-i18n="online.hideSolved">ซ่อนข้อที่ทำถูกแล้ว</span>
           </label>
         </div>
 
         <div class="setup-footer">
-          <p class="muted" id="match-count" aria-live="polite">กำลังโหลด…</p>
-          <button type="button" class="btn btn-primary" id="start-btn" disabled>เริ่มทำโจทย์</button>
+          <p class="muted" id="match-count" aria-live="polite" data-i18n="common.loading">กำลังโหลด…</p>
+          <button type="button" class="btn btn-primary" id="start-btn" disabled data-i18n="online.start">เริ่มทำโจทย์</button>
         </div>
       </form>
     </section>
@@ -85,6 +85,9 @@
 
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+  <script defer src="js/lang/th.js"></script>
+  <script defer src="js/lang/en.js"></script>
+  <script defer src="js/i18n.js"></script>
   <script defer src="js/data.js"></script>
   <script defer src="js/common.js"></script>
   <script defer src="js/online.js"></script>
