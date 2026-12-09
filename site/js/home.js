@@ -1,24 +1,6 @@
 const DREAM_KEY = 'problemweb.dream';
 const SEGMENT_COLORS = ['#5b3fd1', '#2f5fd0', '#8b6cf0', '#1d86c4', '#b39cf7', '#3aa0d8', '#6f4fb8', '#7fb6e6'];
 
-function renderSubjects(subjects) {
-  const grid = document.getElementById('subject-grid');
-  grid.innerHTML = subjects
-    .map(
-      (s) => `
-      <a class="subject-card" href="subject.html?s=${s.id}">
-        <span class="subject-icon">${icon(s.icon)}</span>
-        <span class="subject-text">
-          <strong>${escapeHtml(s.name)}</strong>
-          <span>${escapeHtml(s.description)}</span>
-          ${s.tests.length > 1 ? `<span class="subject-tests">${s.tests.map((t) => escapeHtml(t.name)).join(' · ')}</span>` : ''}
-        </span>
-        <span class="subject-arrow">${icon('chevronRight')}</span>
-      </a>`
-    )
-    .join('');
-}
-
 function optionList(items, placeholder, selectedId) {
   return [`<option value="">${placeholder}</option>`]
     .concat(items.map((item) => `<option value="${item.id}" ${item.id === selectedId ? 'selected' : ''}>${escapeHtml(item.name)}</option>`))
@@ -133,10 +115,5 @@ async function initDream(subjects) {
 
 (async () => {
   const subjects = await Layout.init('home');
-  if (!subjects.length) {
-    showError(document.getElementById('subject-grid'), 'โหลดรายชื่อวิชาไม่สำเร็จ');
-    return;
-  }
-  renderSubjects(subjects);
   initDream(subjects);
 })();

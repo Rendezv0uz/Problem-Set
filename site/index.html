@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>คลังข้อสอบ | ข้อสอบ A-Level แยกตามวิชาและปี</title>
-  <meta name="description" content="รวมข้อสอบ A-Level เก่า แยกตามวิชาและปี สร้างชุดข้อสอบเป็น PDF และดูสัดส่วนคะแนนมหาวิทยาลัยในฝัน">
+  <title>คลังข้อสอบ | โค้ชเตรียมสอบ A-Level ด้วย AI</title>
+  <meta name="description" content="ฝึกทำข้อสอบ A-Level ให้ AI ช่วยหาจุดที่ยังพลาด และวางแผนไปให้ถึงคะแนนที่คณะในฝันต้องการ">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,59 +15,115 @@
   <header id="site-header" class="site-header"></header>
 
   <main>
-    <section class="hero">
+    <section class="hero lp-hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">A-Level · TCAS</p>
-          <h1>คลังข้อสอบสำหรับเตรียมสอบ</h1>
-          <p class="lead">รวมข้อสอบเก่า แยกตามวิชาและปี เพื่อให้ค้นหาและฝึกทำได้ง่ายขึ้น</p>
+          <p class="eyebrow">โค้ชเตรียมสอบ A-Level · TCAS</p>
+          <h1>รู้ว่าต้องพัฒนา<span class="lp-mark">ตรงไหน<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11c40-7 95-9 194-3" fill="none" stroke="#f2a65a" stroke-width="5" stroke-linecap="round"/></svg></span><br>ก่อนถึงวันสอบ</h1>
+          <p class="lead">ฝึกทำโจทย์และข้อสอบเสมือนจริง แล้วให้ AI ช่วยดูว่าคุณพลาดตรงไหนบ่อย และควรฝึกอะไรต่อ เพื่อไปให้ถึงคะแนนที่คณะในฝันต้องการ</p>
           <div class="hero-actions">
-            <a class="btn btn-light" href="create.html">สร้างชุดข้อสอบ</a>
-            <a class="btn btn-outline-light" href="#dream">ดูสัดส่วนคะแนนมหาวิทยาลัย</a>
+            <a class="btn btn-light" href="online.html">เริ่มฝึกกับโค้ช</a>
+            <a class="btn btn-outline-light" href="#dream">ตั้งเป้าหมายคณะ</a>
           </div>
+          <p class="lp-note">AI โค้ชกำลังพัฒนา ระหว่างนี้ฝึกทำโจทย์และดูสัดส่วนคะแนนของคณะได้เลย</p>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 340 250" fill="none">
-            <ellipse cx="160" cy="222" rx="140" ry="16" fill="#ffffff" opacity=".07"/>
-            <rect x="40" y="168" width="190" height="34" rx="7" fill="#8f7cf7"/>
-            <rect x="52" y="174" width="172" height="8" rx="2" fill="#ffffff" opacity=".9"/>
-            <rect x="52" y="186" width="172" height="8" rx="2" fill="#ffffff" opacity=".55"/>
-            <rect x="58" y="132" width="168" height="34" rx="7" fill="#4f6fe0"/>
-            <rect x="70" y="138" width="150" height="8" rx="2" fill="#ffffff" opacity=".9"/>
-            <rect x="70" y="150" width="150" height="8" rx="2" fill="#ffffff" opacity=".55"/>
-            <rect x="48" y="98" width="176" height="32" rx="7" fill="#b9a8ff"/>
-            <rect x="60" y="104" width="158" height="7" rx="2" fill="#ffffff" opacity=".9"/>
-            <rect x="60" y="115" width="158" height="7" rx="2" fill="#ffffff" opacity=".55"/>
-            <rect x="196" y="98" width="10" height="32" fill="#f2a65a"/>
-            <g transform="rotate(9 270 110)">
-              <rect x="214" y="22" width="112" height="160" rx="12" fill="#ffffff"/>
-              <rect x="232" y="44" width="62" height="8" rx="4" fill="#c9c1f5"/>
-              <path d="M234 76l6 6 11-12" stroke="#5b3fd1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-              <rect x="258" y="73" width="50" height="7" rx="3.5" fill="#dcd6fa"/>
-              <path d="M234 104l6 6 11-12" stroke="#5b3fd1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-              <rect x="258" y="101" width="44" height="7" rx="3.5" fill="#dcd6fa"/>
-              <path d="M234 132l6 6 11-12" stroke="#5b3fd1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-              <rect x="258" y="129" width="50" height="7" rx="3.5" fill="#dcd6fa"/>
-              <rect x="232" y="156" width="40" height="7" rx="3.5" fill="#dcd6fa"/>
-            </g>
-            <path d="M42 46l3.5 9.5L55 59l-9.5 3.5L42 72l-3.5-9.5L29 59l9.5-3.5z" fill="#ffffff" opacity=".55"/>
-            <path d="M170 30l2.5 6.5L179 39l-6.5 2.5L170 48l-2.5-6.5L161 39l6.5-2.5z" fill="#ffffff" opacity=".4"/>
-            <path d="M320 200l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#ffffff" opacity=".45"/>
-          </svg>
+
+        <div class="lp-coach" aria-label="ตัวอย่างสรุปจากโค้ช">
+          <div class="lp-coach-head">
+            <strong>สรุปจากโค้ช</strong>
+            <span class="lp-tag">ตัวอย่าง</span>
+          </div>
+          <div class="lp-score">
+            <div>
+              <span class="lp-score-label">ข้อสอบเสมือนจริงล่าสุด</span>
+              <span class="lp-score-num">60</span>
+            </div>
+            <span class="lp-score-arrow" aria-hidden="true">→</span>
+            <div>
+              <span class="lp-score-label">เป้าหมาย</span>
+              <span class="lp-score-num lp-score-goal">80</span>
+            </div>
+          </div>
+          <div class="lp-progress" role="img" aria-label="ความคืบหน้า 60 จาก 80"><span style="width:75%"></span></div>
+          <p class="lp-coach-sub">จุดที่ควรพัฒนาก่อน</p>
+          <ul class="lp-weak">
+            <li>
+              <span class="lp-weak-topic">เวกเตอร์</span>
+              <span class="lp-weak-why">พลาดเมื่อต้องแปลงโจทย์บรรยายเป็นสมการ</span>
+            </li>
+            <li>
+              <span class="lp-weak-topic">ความน่าจะเป็น</span>
+              <span class="lp-weak-why">นับกรณีซ้ำเมื่อมีเงื่อนไขมากกว่าหนึ่งข้อ</span>
+            </li>
+            <li>
+              <span class="lp-weak-topic">ลิมิต</span>
+              <span class="lp-weak-why">ตอบถูก แต่ใช้เวลาต่อข้อนานเกินไป</span>
+            </li>
+          </ul>
+          <p class="lp-coach-plan">สัปดาห์นี้: ฝึกโจทย์บรรยายเรื่องเวกเตอร์ 12 ข้อ</p>
         </div>
       </div>
     </section>
 
-    <section class="section container" aria-labelledby="subjects-title">
-      <h2 class="section-title" id="subjects-title">เลือกหมวดหมู่ข้อสอบ</h2>
-      <div class="subject-grid" id="subject-grid">
-        <div class="skeleton-card"></div>
-        <div class="skeleton-card"></div>
-        <div class="skeleton-card"></div>
+    <section class="section container" aria-labelledby="how-title">
+      <p class="lp-eyebrow">ทำงานอย่างไร</p>
+      <h2 class="section-title" id="how-title">จากโจทย์ข้อแรก ถึงคะแนนที่ตั้งใจ</h2>
+      <div class="lp-steps">
+        <article class="lp-step">
+          <span class="lp-step-no">ขั้นที่ 1</span>
+          <h3>ทำโจทย์และข้อสอบเสมือนจริง</h3>
+          <p>ฝึกจากข้อสอบเก่าจริง ระบบจะจำว่าคุณทำข้อไหน ถูกหรือผิด และใช้เวลาเท่าไร</p>
+          <div class="lp-visual lp-dots" aria-hidden="true">
+            <span class="ok"></span><span class="ok"></span><span class="no"></span><span class="ok"></span><span class="ok"></span>
+            <span class="no"></span><span class="ok"></span><span class="ok"></span><span class="no"></span><span class="ok"></span>
+            <span class="ok"></span><span class="ok"></span><span class="ok"></span><span class="no"></span><span class="ok"></span>
+          </div>
+        </article>
+        <article class="lp-step">
+          <span class="lp-step-no">ขั้นที่ 2</span>
+          <h3>ให้ AI หาจุดที่ยังพลาด</h3>
+          <p>ไม่ได้ดูแค่ว่าหัวข้อไหนคะแนนต่ำ แต่ดูว่าคุณพลาดแบบไหน และพลาดซ้ำในจุดเดิมหรือเปล่า</p>
+          <div class="lp-visual lp-bars" aria-hidden="true">
+            <div><span>เซต</span><i style="width:88%"></i></div>
+            <div><span>เวกเตอร์</span><i class="low" style="width:38%"></i></div>
+            <div><span>ลิมิต</span><i class="mid" style="width:62%"></i></div>
+          </div>
+        </article>
+        <article class="lp-step">
+          <span class="lp-step-no">ขั้นที่ 3</span>
+          <h3>ฝึกตามแผน แล้ววัดผลกับเป้าหมาย</h3>
+          <p>ได้แผนฝึกที่ปรับตามผลล่าสุด และเห็นว่าคะแนนเข้าใกล้เป้าหมายของคณะที่เลือกแค่ไหน</p>
+          <div class="lp-visual lp-trend" aria-hidden="true">
+            <svg viewBox="0 0 220 80" preserveAspectRatio="none">
+              <line x1="0" y1="14" x2="220" y2="14" stroke="#f2a65a" stroke-width="2" stroke-dasharray="5 5"/>
+              <polyline points="6,66 52,58 98,50 144,40 190,30" fill="none" stroke="#5b3fd1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="190" cy="30" r="5" fill="#5b3fd1"/>
+            </svg>
+            <span class="lp-trend-goal">เป้าหมาย</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="diff-title">
+      <p class="lp-eyebrow">ต่างจากการดูคะแนนรายหัวข้อ</p>
+      <h2 class="section-title" id="diff-title">ไม่ใช่แค่บอกว่าเรื่องไหนคะแนนต่ำ</h2>
+      <div class="lp-compare">
+        <article class="lp-compare-card">
+          <span class="lp-compare-label">แบบที่คุ้นเคย</span>
+          <p class="lp-compare-quote">“คะแนนเรื่องเวกเตอร์ต่ำ ไปทวนเวกเตอร์ทั้งบท”</p>
+          <p class="muted">บอกได้ว่าเรื่องไหนอ่อน แต่ไม่รู้ว่าอ่อนเพราะอะไร จึงต้องทวนทุกอย่างใหม่หมด</p>
+        </article>
+        <article class="lp-compare-card lp-compare-coach">
+          <span class="lp-compare-label">โค้ช AI <span class="lp-tag">ตัวอย่าง</span></span>
+          <p class="lp-compare-quote">“พลาดเวกเตอร์ 4 ใน 5 ข้อ และทุกข้อเป็นโจทย์บรรยายที่ต้องตั้งสมการเอง ส่วนข้อที่คำนวณตรง ๆ ทำถูกหมด”</p>
+          <p>จึงแนะนำให้ฝึกการอ่านโจทย์และตั้งสมการ ไม่ต้องทวนสูตรใหม่ทั้งบท ใช้เวลาน้อยลงแต่ตรงจุดกว่า</p>
+        </article>
       </div>
     </section>
 
     <section class="section container" id="dream" aria-labelledby="dream-title">
+      <p class="lp-eyebrow">เป้าหมายของคุณ</p>
       <h2 class="section-title" id="dream-title">มหาวิทยาลัยในฝัน</h2>
       <p class="section-sub">เลือกมหาวิทยาลัยและคณะเพื่อดูสัดส่วนคะแนนที่ใช้ยื่น เว็บจะจำตัวเลือกไว้ในเบราว์เซอร์นี้</p>
       <div class="dream-card">
@@ -82,6 +138,44 @@
           </label>
         </div>
         <div class="dream-result" id="dream-result" aria-live="polite"></div>
+      </div>
+      <div class="lp-dream-cta">
+        <p>อยากรู้ว่าต้องฝึกอะไรเพื่อไปให้ถึงคณะนี้?</p>
+        <a class="btn btn-primary" href="online.html">เริ่มโค้ชชิ่ง</a>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="tools-title">
+      <p class="lp-eyebrow">มีอะไรให้ใช้บ้าง</p>
+      <h2 class="section-title" id="tools-title">ทุกอย่างที่ใช้เตรียมสอบ อยู่ในที่เดียว</h2>
+      <div class="lp-features">
+        <a class="lp-feature" href="exams.html">
+          <strong>ข้อสอบเก่า</strong>
+          <span>ข้อสอบ A-Level ฉบับเต็ม แยกตามวิชาและปี เปิดดูหรือดาวน์โหลดได้</span>
+        </a>
+        <a class="lp-feature" href="online.html">
+          <strong>ฝึกทำออนไลน์</strong>
+          <span>เลือกวิชาและหัวข้อ แล้วทำโจทย์ได้เรื่อย ๆ พร้อมเฉลยและคำอธิบาย</span>
+        </a>
+        <a class="lp-feature" href="create.html">
+          <strong>สร้างชุดข้อสอบ PDF</strong>
+          <span>เลือกหัวข้อและช่วงปี แล้วดาวน์โหลดเป็นชุดข้อสอบพร้อมเฉลยไว้พิมพ์</span>
+        </a>
+        <a class="lp-feature" href="#dream">
+          <strong>สัดส่วนคะแนนคณะ</strong>
+          <span>ดูว่าคณะที่สนใจใช้คะแนนวิชาไหนเท่าไร เพื่อแบ่งเวลาเตรียมสอบให้ถูก</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="lp-cta">
+        <h2>เริ่มจากโจทย์ข้อแรกวันนี้</h2>
+        <p>ทุกข้อที่ทำช่วยให้รู้ว่าควรฝึกอะไรต่อ</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="online.html">เริ่มฝึก</a>
+          <a class="btn btn-outline-light" href="exams.html">ดูข้อสอบทั้งหมด</a>
+        </div>
       </div>
     </section>
   </main>

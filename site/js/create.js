@@ -17,6 +17,8 @@ const els = {
   count: document.getElementById('match-count'),
   preview: document.getElementById('preview-list'),
   download: document.getElementById('download-btn'),
+  downloadQuick: document.getElementById('download-quick'),
+  printRoot: document.getElementById('print-root'),
 };
 
 // "subjects" are subject groups (e.g. Math); each has shared topics and one or more tests.
@@ -121,9 +123,9 @@ function renderTopics() {
   els.topicAll.textContent = allChecked ? 'ล้างทั้งหมด' : 'เลือกทั้งหมด';
 }
 
-function problemHtml(problem, index) {
+function problemHtml(problem, index, options = {}) {
   const topics = problem.topics.map(topicName).join(', ');
-  const figure = problem.image
+  const figure = problem.image && !options.hideFigure
     ? `<figure class="q-figure"><img src="${problem.image}" alt="ภาพประกอบข้อ ${index}"></figure>`
     : '';
   const body = Array.isArray(problem.choices)
@@ -138,10 +140,44 @@ function problemHtml(problem, index) {
         <span class="q-no">${index}.</span>
         <span class="q-src">${escapeHtml(originName(problem))} ${problem.year} · ข้อ ${problem.number} · ${escapeHtml(topics)}</span>
       </div>
-      <div class="q-text">${richText(problem.question)}</div>
+      <div class="q-text">${richText(options.question ?? problem.question)}</div>
       ${figure}
       ${body}
     </article>`;
+}
+
+function splitContext(question) {
+  const cut = question.lastIndexOf('\n\n');
+  return cut === -1 ? [null, question] : [question.slice(0, cut), question.slice(cut + 2)];
+}
+
+function sheetQuestionsHtml() {
+  const parts = [];
+  let current = null;
+  selection.forEach((p, i) => {
+    const [context, stem] = splitContext(p.question);
+    if (context !== null && context === current) {
+      parts.push(problemHtml(p, i + 1, { question: stem, hideFigure: true }));
+      return;
+    }
+    let end = i;
+    while (end + 1 < selection.length && splitContext(selection[end + 1].question)[0] === context) end += 1;
+    if (context !== null && end > i) {
+      const figure = p.image ? `<figure class="q-figure"><img src="${p.image}" alt="ภาพประกอบข้อ ${i + 1}–${end + 1}"></figure>` : '';
+      parts.push(`
+        <section class="q-context">
+          <p class="q-context-label">ใช้ตอบข้อ ${i + 1}–${end + 1}</p>
+          <div class="q-text">${richText(context)}</div>
+          ${figure}
+        </section>`);
+      parts.push(problemHtml(p, i + 1, { question: stem, hideFigure: true }));
+      current = context;
+      return;
+    }
+    current = null;
+    parts.push(problemHtml(p, i + 1));
+  });
+  return parts.join('');
 }
 
 function answerText(problem) {
@@ -159,6 +195,7 @@ function renderPreview(matchCount) {
   }
 
   els.download.disabled = n === 0;
+  els.downloadQuick.disabled = n === 0;
 
   if (!n) {
     els.preview.innerHTML = `
@@ -257,7 +294,7 @@ function buildSheet() {
       <p class="pdf-meta">${escapeHtml(sourceLabel)} · ${escapeHtml(currentSubject.name)} · ปี ${state.yearFrom}–${state.yearTo} · ${selection.length} ข้อ</p>
       <p class="pdf-meta">หัวข้อ: ${escapeHtml(topicLabel)}</p>
     </header>
-    <div class="pdf-questions">${selection.map((p, i) => problemHtml(p, i + 1)).join('')}</div>
+    <div class="pdf-questions">${sheetQuestionsHtml()}</div>
     <section class="pdf-answers">
       <h2>เฉลย</h2>
       <p class="pdf-meta">${escapeHtml(title)}</p>
@@ -291,6 +328,26 @@ function waitForImages(root) {
   return Promise.all(images.map((img) => (img.decode ? img.decode().catch(() => {}) : Promise.resolve())));
 }
 
+async function printPdf() {
+  if (!selection.length) return;
+  const sheet = buildSheet();
+  sheet.classList.add('print-sheet');
+  els.printRoot.replaceChildren(sheet);
+  const previousTitle = document.title;
+  document.title = `problemset-${currentSubject.id}-${state.yearFrom}-${state.yearTo}`;
+  document.body.classList.add('is-printing');
+  const cleanup = () => {
+    document.body.classList.remove('is-printing');
+    document.title = previousTitle;
+    els.printRoot.replaceChildren();
+    window.removeEventListener('afterprint', cleanup);
+  };
+  window.addEventListener('afterprint', cleanup);
+  await document.fonts.ready;
+  await waitForImages(sheet);
+  window.print();
+}
+
 async function downloadPdf() {
   if (!selection.length) return;
   if (typeof html2pdf !== 'function') {
@@ -298,9 +355,9 @@ async function downloadPdf() {
     return;
   }
 
-  const label = els.download.innerHTML;
-  els.download.disabled = true;
-  els.download.innerHTML = '<span class="spinner"></span> กำลังสร้าง PDF…';
+  const label = els.downloadQuick.innerHTML;
+  els.downloadQuick.disabled = true;
+  els.downloadQuick.innerHTML = 'กำลังสร้าง PDF…';
   document.body.classList.add('is-exporting');
 
   try {
@@ -341,8 +398,8 @@ async function downloadPdf() {
     alert('สร้าง PDF ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง');
   } finally {
     document.body.classList.remove('is-exporting');
-    els.download.innerHTML = label;
-    els.download.disabled = selection.length === 0;
+    els.downloadQuick.innerHTML = label;
+    els.downloadQuick.disabled = selection.length === 0;
   }
 }
 
@@ -410,7 +467,8 @@ function bindEvents() {
     saveState();
   });
 
-  els.download.addEventListener('click', downloadPdf);
+  els.download.addEventListener('click', printPdf);
+  els.downloadQuick.addEventListener('click', downloadPdf);
 }
 
 (async () => {

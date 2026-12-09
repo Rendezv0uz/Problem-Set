@@ -16,7 +16,7 @@ All paths are relative to the project root (the folder that contains `site/` and
 | `agent/ocr-log.md` | The list of PDFs already processed. Read it first, update it last. |
 | `agent/output/` | Your output: one JSON file per exam. |
 | `agent/output/images/` | Cropped diagrams for problems that need an image. |
-| `site/data/subjects.json` | Read-only. The allowed subject IDs and topic IDs. |
+| `site/data/subjects.json` | Read-only. The allowed subject IDs and topic IDs. A subject with a `group` (for example every math test has `"group": "math"`) uses that group's `topics` from the `groups` list, not its own. |
 | `site/data/problems/` | **Do not write here.** A person copies approved output in after review. |
 
 ## Input file naming
@@ -62,7 +62,7 @@ Do not write a report file. Give the review summary in your chat reply instead (
 |---|---|
 | `id` | `{source}-{subject}-{year}-{NN}`. `NN` is the question number padded to 2 digits (`05`, `12`). |
 | `source`, `subject`, `year` | From the file name. `year` is a number, not a string. |
-| `topics` | One or more topic IDs from `site/data/subjects.json` for this subject. Never invent a new ID. If nothing fits, use the closest one and flag it. |
+| `topics` | One or more topic IDs from `site/data/subjects.json` for this subject, or for its group if it has one. Never invent a new ID. If nothing fits, use the closest one and flag it. |
 | `number` | The question number printed in the exam. Number, not string. |
 | `type` | `"choice"` if the problem has answer options, `"written"` if the student writes or fills in an answer. |
 | `question` | The full question text (see Text and LaTeX rules). Do not include the question number. |

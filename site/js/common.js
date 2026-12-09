@@ -73,6 +73,7 @@ const Store = {
 const Layout = (() => {
   const NAV = [
     { id: 'home', href: 'index.html', label: 'หน้าแรก' },
+    { id: 'exams', href: 'exams.html', label: 'ข้อสอบ' },
     { id: 'subject', label: 'วิชา', dropdown: true },
     { id: 'online', href: 'online.html', label: 'ฝึกทำออนไลน์' },
     { id: 'create', href: 'create.html', label: 'สร้างชุดข้อสอบ' },
@@ -115,11 +116,12 @@ const Layout = (() => {
           <span class="brand-mark">${icon('book')}</span>
           <div>
             <strong>คลังข้อสอบ</strong>
-            <p>รวมข้อสอบ A-Level แยกตามวิชาและปี สำหรับเตรียมสอบ TCAS</p>
+            <p>โค้ชเตรียมสอบ A-Level ฝึกจากข้อสอบจริง แล้วรู้ว่าควรพัฒนาตรงไหน</p>
           </div>
         </div>
         <nav class="footer-links" aria-label="ลิงก์ท้ายเว็บ">
           <a href="index.html">หน้าแรก</a>
+          <a href="exams.html">ข้อสอบ</a>
           <a href="online.html">ฝึกทำออนไลน์</a>
           <a href="create.html">สร้างชุดข้อสอบ</a>
           <a href="about.html">เกี่ยวกับเรา</a>

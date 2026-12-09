@@ -10,3 +10,4 @@ Status values:
 |---|---|---|---|---|---|---|
 | alevel-physics-2568.pdf | 2026-11-06 | alevel-physics-2568.json | 30 | 9 | Inside PDF (page 23) | published |
 | alevel-math1-2568.pdf | 2026-11-06 | alevel-math1-2568.json | 30 | 2 | Inside PDF (page 21) | published |
+| alevel-english-2568.pdf | 2026-11-06 | alevel-english-2568.json | 80 | 3 | Inside PDF (page 37) | awaiting review |
