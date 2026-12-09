@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/planner.css">
 </head>
 <body>
   <header id="site-header" class="site-header"></header>
@@ -124,20 +125,25 @@
 
     <section class="section container" id="dream" aria-labelledby="dream-title">
       <p class="lp-eyebrow">เป้าหมายของคุณ</p>
-      <h2 class="section-title" id="dream-title">มหาวิทยาลัยในฝัน</h2>
-      <p class="section-sub">เลือกมหาวิทยาลัยและคณะเพื่อดูสัดส่วนคะแนนที่ใช้ยื่น เว็บจะจำตัวเลือกไว้ในเบราว์เซอร์นี้</p>
-      <div class="dream-card">
-        <div class="dream-controls">
-          <label class="field">
-            <span class="field-label">มหาวิทยาลัย</span>
-            <select id="uni-select"></select>
-          </label>
-          <label class="field">
-            <span class="field-label">คณะ / สาขา</span>
-            <select id="faculty-select" disabled></select>
-          </label>
-        </div>
-        <div class="dream-result" id="dream-result" aria-live="polite"></div>
+      <h2 class="section-title" id="dream-title">วางแผนคะแนน กสพท</h2>
+      <p class="section-sub">เลือกคณะและมหาวิทยาลัย กสพท ที่อยากเข้า เพื่อดูคะแนนล่าสุด แล้วกด "วางแผนคะแนน" เพื่อตั้งเป้าแต่ละวิชา เว็บจะจำตัวเลือกไว้ในเบราว์เซอร์นี้</p>
+
+      <!-- COTMES scores, compact view. Logic: js/planner.js, data: data/cotmes.json. Full planner: planner.html -->
+      <div class="pl-pick">
+        <label class="field">
+          <span class="field-label">① คณะ</span>
+          <select id="faculty-select"></select>
+        </label>
+        <label class="field">
+          <span class="field-label">② มหาวิทยาลัย</span>
+          <select id="program-select"></select>
+        </label>
+      </div>
+      <p class="muted pl-small" id="program-note" aria-live="polite"></p>
+      <div class="pl-card pl-summary" id="summary" aria-live="polite"></div>
+      <div class="pl-summary-actions">
+        <a class="btn btn-primary" href="planner.html">วางแผนคะแนน</a>
+        <span class="muted pl-small">ตั้งเป้าคะแนนแต่ละวิชา เทียบกับคะแนนย้อนหลังของคณะนี้</span>
       </div>
       <div class="lp-dream-cta">
         <p>อยากรู้ว่าต้องฝึกอะไรเพื่อไปให้ถึงคณะนี้?</p>
@@ -185,5 +191,6 @@
   <script src="js/data.js"></script>
   <script src="js/common.js"></script>
   <script src="js/home.js"></script>
+  <script src="js/planner.js"></script>
 </body>
 </html>
