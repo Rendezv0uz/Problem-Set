@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ข้อสอบ | คลังข้อสอบ</title>
-  <meta name="description" content="รวมข้อสอบ A-Level เก่า แยกตามวิชาและปี เปิดดู ดาวน์โหลด หรือนำไปฝึกทำและสร้างชุดข้อสอบ">
+  <title data-i18n="title.exams">ข้อสอบ | คลังข้อสอบ</title>
+  <meta name="description" content="รวมข้อสอบ A-Level เก่า แยกตามวิชาและปี เปิดดู ดาวน์โหลด หรือนำไปฝึกทำและสร้างชุดข้อสอบ" data-i18n-attr="content:desc.exams">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,22 +17,22 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <nav class="crumbs" aria-label="เส้นทาง">
-          <a href="index.html">หน้าแรก</a>
+        <nav class="crumbs" aria-label="เส้นทาง" data-i18n-attr="aria-label:nav.crumbs">
+          <a href="index.html" data-i18n="nav.home">หน้าแรก</a>
           <span aria-hidden="true">/</span>
-          <span>ข้อสอบ</span>
+          <span data-i18n="nav.exams">ข้อสอบ</span>
         </nav>
-        <h1>ข้อสอบ</h1>
-        <p class="lead">รวมข้อสอบเก่า แยกตามวิชาและปี เพื่อให้ค้นหาและฝึกทำได้ง่ายขึ้น</p>
+        <h1 data-i18n="nav.exams">ข้อสอบ</h1>
+        <p class="lead" data-i18n="exams.lead">รวมข้อสอบเก่า แยกตามวิชาและปี เพื่อให้ค้นหาและฝึกทำได้ง่ายขึ้น</p>
         <div class="hero-actions">
-          <a class="btn btn-light" href="online.html">ฝึกทำออนไลน์</a>
-          <a class="btn btn-outline-light" href="create.html">สร้างชุดข้อสอบ</a>
+          <a class="btn btn-light" href="online.html" data-i18n="nav.online">ฝึกทำออนไลน์</a>
+          <a class="btn btn-outline-light" href="create.html" data-i18n="nav.create">สร้างชุดข้อสอบ</a>
         </div>
       </div>
     </section>
 
     <section class="section container" aria-labelledby="subjects-title">
-      <h2 class="section-title" id="subjects-title">เลือกหมวดหมู่ข้อสอบ</h2>
+      <h2 class="section-title" id="subjects-title" data-i18n="exams.choose">เลือกหมวดหมู่ข้อสอบ</h2>
       <div class="subject-grid" id="subject-grid">
         <div class="skeleton-card"></div>
         <div class="skeleton-card"></div>
@@ -42,6 +42,12 @@
   </main>
 
   <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/lang/th.js"></script>
+
+  <script src="js/lang/en.js"></script>
+
+  <script src="js/i18n.js"></script>
 
   <script src="js/data.js"></script>
   <script src="js/common.js"></script>

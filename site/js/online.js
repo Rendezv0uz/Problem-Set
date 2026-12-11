@@ -161,7 +161,7 @@ function renderTopics() {
         <div class="topic-block">
           <div class="field-label-row">
             <strong class="topic-block-title">${escapeHtml(g.name)}</strong>
-            <button type="button" class="link-btn" data-toggle-group="${g.id}">${allChecked ? 'ล้างทั้งหมด' : 'เลือกทั้งหมด'}</button>
+            <button type="button" class="link-btn" data-toggle-group="${g.id}">${allChecked ? t('common.clearAll') : t('common.selectAll')}</button>
           </div>
           <div class="chip-group">${chips}</div>
         </div>`;
@@ -195,9 +195,9 @@ function renderYears() {
 function renderMatchCount() {
   const n = pool().length;
   const groupIds = state.groups;
-  if (!groupIds.length) els.count.textContent = 'เลือกวิชาอย่างน้อย 1 วิชา';
-  else if (!state.topics.some((k) => groupIds.includes(k.split(':')[0]))) els.count.textContent = 'เลือกหัวข้ออย่างน้อย 1 หัวข้อ';
-  else els.count.textContent = `มี ${n} ข้อที่ตรงเงื่อนไข`;
+  if (!groupIds.length) els.count.textContent = t('online.needSubject');
+  else if (!state.topics.some((k) => groupIds.includes(k.split(':')[0]))) els.count.textContent = t('common.needTopic');
+  else els.count.textContent = t('online.matches', { n });
   els.start.disabled = n === 0;
 }
 
@@ -231,7 +231,7 @@ async function onSubjectChange() {
   const added = next.filter((id) => !state.groups.includes(id));
   const removed = state.groups.filter((id) => !next.includes(id));
 
-  els.count.textContent = 'กำลังโหลด…';
+  els.count.textContent = t('common.loading');
   els.start.disabled = true;
   try {
     await ensureLoaded(added);
@@ -297,12 +297,12 @@ function renderStats() {
   const correct = history.filter((h) => h.correct).length;
   const pct = done ? Math.round((correct / done) * 100) : 0;
   statsBar.innerHTML = `
-    <div class="stat"><strong>${done}</strong><span>ทำแล้ว</span></div>
-    <div class="stat"><strong>${correct}</strong><span>ถูก${done ? ` (${pct}%)` : ''}</span></div>
-    <div class="stat"><strong>${streak}</strong><span>ถูกติดกัน</span></div>
+    <div class="stat"><strong>${done}</strong><span>${t('online.done')}</span></div>
+    <div class="stat"><strong>${correct}</strong><span>${t('online.correct')}${done ? ` (${pct}%)` : ''}</span></div>
+    <div class="stat"><strong>${streak}</strong><span>${t('online.streak')}</span></div>
     <div class="stats-actions">
-      ${done ? '<button type="button" class="btn btn-soft btn-sm" id="summary-btn">ดูสรุป</button>' : ''}
-      <button type="button" class="btn btn-ghost-dark btn-sm" id="change-btn">เปลี่ยนหัวข้อ</button>
+      ${done ? `<button type="button" class="btn btn-soft btn-sm" id="summary-btn">${t('online.summaryBtn')}</button>` : ''}
+      <button type="button" class="btn btn-ghost-dark btn-sm" id="change-btn">${t('online.changeTopics')}</button>
     </div>`;
   const summaryBtn = document.getElementById('summary-btn');
   if (summaryBtn) summaryBtn.addEventListener('click', renderSummary);
@@ -317,11 +317,11 @@ function nextQuestion() {
     current = null;
     stage.innerHTML = `
       <div class="empty-state">
-        <p><strong>ทำครบทุกข้อที่เลือกแล้ว (${total} ข้อ)</strong></p>
-        <p class="muted">เปลี่ยนหัวข้อเพื่อฝึกเรื่องอื่น หรือสุ่มวนทำใหม่อีกรอบ</p>
+        <p><strong>${t('online.allDone', { n: total })}</strong></p>
+        <p class="muted">${t('online.allDoneHint')}</p>
         <div class="result-actions">
-          <button type="button" class="btn btn-primary" id="again-btn">${icon('shuffle', 'icon-sm')} สุ่มวนใหม่</button>
-          <button type="button" class="btn btn-soft" id="topics-btn">เปลี่ยนหัวข้อ</button>
+          <button type="button" class="btn btn-primary" id="again-btn">${icon('shuffle', 'icon-sm')} ${t('online.again')}</button>
+          <button type="button" class="btn btn-soft" id="topics-btn">${t('online.changeTopics')}</button>
         </div>
       </div>`;
     document.getElementById('again-btn').addEventListener('click', () => {
@@ -340,7 +340,7 @@ function nextQuestion() {
 
 function choiceListHtml(problem) {
   return `
-    <div class="option-list" role="radiogroup" aria-label="ตัวเลือก">
+    <div class="option-list" role="radiogroup" aria-label="${t('online.choices')}">
       ${problem.choices
         .map(
           (c, k) => `
@@ -357,13 +357,13 @@ function choiceListHtml(problem) {
 function writtenHtml() {
   return `
     <label class="field written-field">
-      <span class="field-label">คำตอบของคุณ</span>
-      <input type="text" id="written-input" autocomplete="off" placeholder="พิมพ์คำตอบ">
+      <span class="field-label">${t('online.yourAnswer')}</span>
+      <input type="text" id="written-input" autocomplete="off" placeholder="${t('online.typeAnswer')}">
     </label>`;
 }
 
 function originLabel(problem) {
-  return `ข้อ ${problem.number} · ${sourceName(problem.source)} ${problem.year}`;
+  return t('online.origin', { n: problem.number, source: sourceName(problem.source), year: problem.year });
 }
 
 function renderQuestion() {
@@ -376,18 +376,18 @@ function renderQuestion() {
   stage.innerHTML = `
     <article class="practice-card">
       <div class="q-head">
-        <span class="q-no">ข้อที่ ${history.length + 1}</span>
+        <span class="q-no">${t('online.qNo', { n: history.length + 1 })}</span>
         <span class="q-src" id="q-src">${escapeHtml(sourceName(problem.source))}</span>
       </div>
       <div class="q-text practice-question">${richText(problem.question)}</div>
-      ${problem.image ? `<figure class="q-figure"><img src="${problem.image}" alt="ภาพประกอบโจทย์"></figure>` : ''}
+      ${problem.image ? `<figure class="q-figure"><img src="${problem.image}" alt="${t('online.figure')}"></figure>` : ''}
       ${isChoice ? choiceListHtml(problem) : writtenHtml()}
       <div class="feedback" id="feedback" hidden></div>
     </article>
     <div class="practice-actions">
-      <span class="muted practice-hint">${isChoice ? `กด 1–${problem.choices.length} เพื่อเลือก · ` : ''}Enter เพื่อส่งคำตอบ</span>
-      <button type="button" class="btn btn-ghost-dark" id="giveup-btn" hidden>ยอมแพ้</button>
-      <button type="button" class="btn btn-primary" id="action-btn" disabled>ส่งคำตอบ</button>
+      <span class="muted practice-hint">${isChoice ? t('online.hintChoice', { n: problem.choices.length }) : ''}${t('online.hintEnter')}</span>
+      <button type="button" class="btn btn-ghost-dark" id="giveup-btn" hidden>${t('online.giveUp')}</button>
+      <button type="button" class="btn btn-primary" id="action-btn" disabled>${t('online.submit')}</button>
     </div>`;
 
   renderMath(stage);
@@ -445,8 +445,8 @@ function submitAnswer() {
     const feedback = document.getElementById('feedback');
     feedback.className = 'feedback is-wrong';
     feedback.innerHTML = `
-      <p class="feedback-title">${icon('close', 'icon-sm')} ยังไม่ถูก</p>
-      <p>ลองตอบใหม่ได้เรื่อย ๆ หรือกด “ยอมแพ้” เพื่อดูเฉลย (ลองแล้ว ${attempts} ครั้ง)</p>`;
+      <p class="feedback-title">${icon('close', 'icon-sm')} ${t('online.notYet')}</p>
+      <p>${t('online.tryAgain', { n: attempts })}</p>`;
     feedback.hidden = false;
     document.getElementById('giveup-btn').hidden = false;
     return;
@@ -491,17 +491,17 @@ function finish(correct) {
   const feedback = document.getElementById('feedback');
   feedback.className = `feedback ${correct ? 'is-correct' : 'is-wrong'}`;
   feedback.innerHTML = correct
-    ? `<p class="feedback-title">${icon('check', 'icon-sm')} ถูกต้อง!${attempts > 1 ? ` (ใช้ ${attempts} ครั้ง)` : ''}</p>
+    ? `<p class="feedback-title">${icon('check', 'icon-sm')} ${t('online.correctTitle')}${attempts > 1 ? t('online.usedAttempts', { n: attempts }) : ''}</p>
        ${problem.explanation ? `<p class="feedback-explain">${richText(problem.explanation)}</p>` : ''}`
-    : `<p class="feedback-title">${icon('close', 'icon-sm')} เฉลย</p>
-       <p>คำตอบที่ถูกคือ <strong>${answerLabel}</strong></p>
+    : `<p class="feedback-title">${icon('close', 'icon-sm')} ${t('online.answerTitle')}</p>
+       <p>${t('online.correctIs')} <strong>${answerLabel}</strong></p>
        ${problem.explanation ? `<p class="feedback-explain">${richText(problem.explanation)}</p>` : ''}`;
   feedback.hidden = false;
   renderMath(feedback);
 
   document.getElementById('giveup-btn').hidden = true;
   const actionBtn = document.getElementById('action-btn');
-  actionBtn.textContent = 'ข้อถัดไป';
+  actionBtn.textContent = t('online.next');
   actionBtn.disabled = false;
   actionBtn.focus({ preventScroll: true });
   renderStats();
@@ -522,8 +522,8 @@ function renderSummary() {
       <li class="review-row ${h.correct ? 'is-correct' : 'is-wrong'}">
         <span class="review-mark">${icon(h.correct ? 'check' : 'close', 'icon-sm')}</span>
         <span class="review-text">
-          <strong>ข้อที่ ${i + 1} · ${escapeHtml(originLabel(h.problem))}</strong>
-          <span class="muted">${h.gaveUp ? 'ยอมแพ้' : h.attempts === 1 ? 'ถูกในครั้งแรก' : `ถูกในครั้งที่ ${h.attempts}`}</span>
+          <strong>${t('online.qNo', { n: i + 1 })} · ${escapeHtml(originLabel(h.problem))}</strong>
+          <span class="muted">${h.gaveUp ? t('online.gaveUp') : h.attempts === 1 ? t('online.firstTry') : t('online.nthTry', { n: h.attempts })}</span>
         </span>
       </li>`
     )
@@ -531,13 +531,13 @@ function renderSummary() {
 
   stage.innerHTML = `
     <article class="practice-card result-card">
-      <h2>สรุปการฝึกครั้งนี้</h2>
-      <p class="muted">ตอบถูก ${correct} จาก ${done} ข้อ (${Math.round((correct / done) * 100)}%)</p>
+      <h2>${t('online.summaryTitle')}</h2>
+      <p class="muted">${t('online.summaryScore', { c: correct, d: done, p: Math.round((correct / done) * 100) })}</p>
       <ul class="review-list">${rows}</ul>
       <div class="result-actions">
-        <button type="button" class="btn btn-primary" id="continue-btn">ทำต่อ</button>
-        <button type="button" class="btn btn-soft" id="reset-btn">เริ่มนับใหม่</button>
-        <a class="btn btn-ghost-dark" href="create.html">สร้างชุดข้อสอบ PDF</a>
+        <button type="button" class="btn btn-primary" id="continue-btn">${t('online.continue')}</button>
+        <button type="button" class="btn btn-soft" id="reset-btn">${t('online.reset')}</button>
+        <a class="btn btn-ghost-dark" href="create.html">${t('online.pdf')}</a>
       </div>
     </article>`;
   document.getElementById('continue-btn').addEventListener('click', () => {
@@ -630,7 +630,7 @@ function restoreState() {
   }
   await Layout.init('online');
   if (!groups.length) {
-    setupView.innerHTML = '<div class="empty-state"><p>โหลดรายชื่อวิชาไม่สำเร็จ</p></div>';
+    setupView.innerHTML = `<div class="empty-state"><p>${t('error.loadSubjects')}</p></div>`;
     return;
   }
 
