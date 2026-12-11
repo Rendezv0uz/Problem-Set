@@ -1,0 +1,2832 @@
+{
+    "note":  "COTMES (กสพท) round 3 history, A-Level era only (2566-2569). 2567-2569: official COTMES max/min/avg. 2566: CUPT mytcas. seats/applicants/admitted from mytcas. verified=false until checked by a human.",
+    "sources":  {
+                    "cotmes":  "https://cotmesadmission.com/cotmes_stat.html",
+                    "mytcas":  "https://www.mytcas.com/stat/"
+                },
+    "scoring":  {
+                    "note":  "Same weights for every COTMES program (confirmed by the site owner). Points out of 100. A-Level = 70% of total; Science (28) is split equally between physics, chemistry, biology (28/3 each). Each A-Level subject must reach at least 30% of its full marks.",
+                    "weights":  {
+                                    "tpat1":  30,
+                                    "alevel_physics":  9.333333333333334,
+                                    "alevel_chemistry":  9.333333333333334,
+                                    "alevel_biology":  9.333333333333334,
+                                    "alevel_math1":  14,
+                                    "alevel_english":  14,
+                                    "alevel_thai":  7,
+                                    "alevel_social":  7
+                                },
+                    "scienceSplit":  "equal",
+                    "minPerAlevelSubjectPercent":  30,
+                    "totalPoints":  100
+                },
+    "years":  [
+                  2566,
+                  2567,
+                  2568,
+                  2569
+              ],
+    "programs":  [
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  83.1524,
+                                                    "min":  66.8238,
+                                                    "avg":  null,
+                                                    "seats":  69,
+                                                    "applicants":  551,
+                                                    "admitted":  69,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  75.5063,
+                                                    "min":  62.5599,
+                                                    "avg":  66.4683,
+                                                    "seats":  59,
+                                                    "applicants":  618,
+                                                    "admitted":  59,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  87.093,
+                                                    "min":  73.3697,
+                                                    "avg":  76.5772,
+                                                    "seats":  57,
+                                                    "applicants":  559,
+                                                    "admitted":  57,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  86.1277,
+                                                    "min":  73.3253,
+                                                    "avg":  76.8347,
+                                                    "seats":  53,
+                                                    "applicants":  424,
+                                                    "admitted":  53,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยเชียงใหม่",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  65.5052,
+                                                    "min":  62.2463,
+                                                    "avg":  null,
+                                                    "seats":  15,
+                                                    "applicants":  806,
+                                                    "admitted":  15,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  66.8215,
+                                                    "min":  58.4645,
+                                                    "avg":  59.8896,
+                                                    "seats":  16,
+                                                    "applicants":  601,
+                                                    "admitted":  16,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  75.3855,
+                                                    "min":  67.3915,
+                                                    "avg":  69.1096,
+                                                    "seats":  23,
+                                                    "applicants":  530,
+                                                    "admitted":  23,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  71.1109,
+                                                    "min":  67.9539,
+                                                    "avg":  69.1888,
+                                                    "seats":  15,
+                                                    "applicants":  435,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยเนชั่น (สถาบันเอกชน)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  54.0032,
+                                                    "min":  42.4192,
+                                                    "avg":  null,
+                                                    "seats":  15,
+                                                    "applicants":  13,
+                                                    "admitted":  1,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  41.8819,
+                                                    "min":  41.8819,
+                                                    "avg":  41.8819,
+                                                    "seats":  15,
+                                                    "applicants":  14,
+                                                    "admitted":  5,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยเวสเทิร์น (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  49.8321,
+                                                    "min":  43.8519,
+                                                    "avg":  null,
+                                                    "seats":  15,
+                                                    "applicants":  18,
+                                                    "admitted":  4,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  49.5339,
+                                                    "min":  49.5339,
+                                                    "avg":  49.5339,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  49.3569,
+                                                    "min":  49.0456,
+                                                    "avg":  49.2013,
+                                                    "seats":  20,
+                                                    "applicants":  15,
+                                                    "admitted":  4,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยกรุงเทพธนบุรี (สถาบันเอกชน)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  44.6058,
+                                                    "min":  44.6058,
+                                                    "avg":  44.6058,
+                                                    "seats":  10,
+                                                    "applicants":  10,
+                                                    "admitted":  1,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  53.306399999999996,
+                                                    "min":  53.306399999999996,
+                                                    "avg":  53.306399999999996,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยขอนแก่น",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  66.8359,
+                                                    "min":  61.074,
+                                                    "avg":  null,
+                                                    "seats":  37,
+                                                    "applicants":  991,
+                                                    "admitted":  37,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  59.3099,
+                                                    "min":  57.8083,
+                                                    "avg":  58.235,
+                                                    "seats":  24,
+                                                    "applicants":  772,
+                                                    "admitted":  24,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  69.6365,
+                                                    "min":  66.8186,
+                                                    "avg":  67.6073,
+                                                    "seats":  20,
+                                                    "applicants":  589,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  70.5316,
+                                                    "min":  67.7069,
+                                                    "avg":  68.2937,
+                                                    "seats":  10,
+                                                    "applicants":  471,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยธรรมศาสตร์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  65.8775,
+                                                    "min":  62.689,
+                                                    "avg":  null,
+                                                    "seats":  30,
+                                                    "applicants":  853,
+                                                    "admitted":  30,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  60.5598,
+                                                    "min":  59.2271,
+                                                    "avg":  59.8728,
+                                                    "seats":  30,
+                                                    "applicants":  777,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  73.7485,
+                                                    "min":  68.9169,
+                                                    "avg":  69.6256,
+                                                    "seats":  30,
+                                                    "applicants":  579,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  71.9889,
+                                                    "min":  69.3549,
+                                                    "avg":  69.9489,
+                                                    "seats":  30,
+                                                    "applicants":  442,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยนเรศวร",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  62.1081,
+                                                    "min":  59.7303,
+                                                    "avg":  null,
+                                                    "seats":  70,
+                                                    "applicants":  1227,
+                                                    "admitted":  70,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  60.0363,
+                                                    "min":  55.3964,
+                                                    "avg":  56.2289,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  66.6871,
+                                                    "min":  64.052,
+                                                    "avg":  65.0598,
+                                                    "seats":  70,
+                                                    "applicants":  1045,
+                                                    "admitted":  70,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  67.7049,
+                                                    "min":  64.4294,
+                                                    "avg":  65.4013,
+                                                    "seats":  53,
+                                                    "applicants":  891,
+                                                    "admitted":  53,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยมหิดล",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  73.4558,
+                                                    "min":  64.3541,
+                                                    "avg":  null,
+                                                    "seats":  80,
+                                                    "applicants":  941,
+                                                    "admitted":  80,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  68.855,
+                                                    "min":  60.4672,
+                                                    "avg":  61.9925,
+                                                    "seats":  82,
+                                                    "applicants":  966,
+                                                    "admitted":  82,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  83.4331,
+                                                    "min":  70.0506,
+                                                    "avg":  71.6421,
+                                                    "seats":  80,
+                                                    "applicants":  832,
+                                                    "admitted":  80,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  82.1991,
+                                                    "min":  70.6558,
+                                                    "avg":  72.6277,
+                                                    "seats":  80,
+                                                    "applicants":  692,
+                                                    "admitted":  80,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  64.2774,
+                                                    "min":  62.3156,
+                                                    "avg":  null,
+                                                    "seats":  40,
+                                                    "applicants":  1093,
+                                                    "admitted":  40,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  60.3505,
+                                                    "min":  58.3653,
+                                                    "avg":  59.1024,
+                                                    "seats":  40,
+                                                    "applicants":  870,
+                                                    "admitted":  40,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  69.7356,
+                                                    "min":  67.5785,
+                                                    "avg":  68.2312,
+                                                    "seats":  30,
+                                                    "applicants":  637,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  70.6403,
+                                                    "min":  68.116,
+                                                    "avg":  69.1563,
+                                                    "seats":  35,
+                                                    "applicants":  550,
+                                                    "admitted":  35,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยสงขลานครินทร์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  68.2878,
+                                                    "min":  60.7433,
+                                                    "avg":  null,
+                                                    "seats":  26,
+                                                    "applicants":  785,
+                                                    "admitted":  26,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  58.7222,
+                                                    "min":  56.5666,
+                                                    "avg":  57.2156,
+                                                    "seats":  32,
+                                                    "applicants":  795,
+                                                    "admitted":  32,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  69.2338,
+                                                    "min":  65.6568,
+                                                    "avg":  66.4529,
+                                                    "seats":  32,
+                                                    "applicants":  606,
+                                                    "admitted":  32,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  70.3233,
+                                                    "min":  65.8662,
+                                                    "avg":  67.0069,
+                                                    "seats":  21,
+                                                    "applicants":  543,
+                                                    "admitted":  21,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "คณะทันตแพทยศาสตร์ มหาวิทยาลัยสยาม (สถาบันเอกชน)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  47.8005,
+                                                    "min":  41.364,
+                                                    "avg":  43.6357,
+                                                    "seats":  30,
+                                                    "applicants":  20,
+                                                    "admitted":  5,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  52.615,
+                                                    "min":  46.4373,
+                                                    "avg":  48.5195,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "วิทยาลัยทันตแพทยศาสตร์ มหาวิทยาลัยรังสิต (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  59.2106,
+                                                    "min":  47.7319,
+                                                    "avg":  null,
+                                                    "seats":  60,
+                                                    "applicants":  128,
+                                                    "admitted":  60,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  55.4127,
+                                                    "min":  44.6152,
+                                                    "avg":  48.6879,
+                                                    "seats":  60,
+                                                    "applicants":  174,
+                                                    "admitted":  60,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  60.568,
+                                                    "min":  47.7851,
+                                                    "avg":  53.2289,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  59.233,
+                                                    "min":  50.4636,
+                                                    "avg":  54.4702,
+                                                    "seats":  60,
+                                                    "applicants":  198,
+                                                    "admitted":  60,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "สำนักวิชาทันตแพทยศาสตร์ มหาวิทยาลัยเทคโนโลยีสุรนารี",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  59.5777,
+                                                    "min":  58.5534,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  360,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  55.601,
+                                                    "min":  54.9567,
+                                                    "avg":  55.1791,
+                                                    "seats":  10,
+                                                    "applicants":  391,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  64.551,
+                                                    "min":  61.8965,
+                                                    "avg":  62.6655,
+                                                    "seats":  22,
+                                                    "applicants":  356,
+                                                    "admitted":  22,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  65.356,
+                                                    "min":  62.7517,
+                                                    "avg":  63.5464,
+                                                    "seats":  26,
+                                                    "applicants":  483,
+                                                    "admitted":  26,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "dentistry",
+                         "name":  "สำนักวิชาทันตแพทยศาสตร์ มหาวิทยาลัยแม่ฟ้าหลวง",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2568":  {
+                                                    "max":  65.6339,
+                                                    "min":  62.2868,
+                                                    "avg":  63.3342,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  85.6875,
+                                                    "min":  72.8402,
+                                                    "avg":  null,
+                                                    "seats":  176,
+                                                    "applicants":  612,
+                                                    "admitted":  176,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  78.62,
+                                                    "min":  65.5051,
+                                                    "avg":  69.8773,
+                                                    "seats":  176,
+                                                    "applicants":  593,
+                                                    "admitted":  176,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  88.9196,
+                                                    "min":  76.954,
+                                                    "avg":  80.8935,
+                                                    "seats":  176,
+                                                    "applicants":  728,
+                                                    "admitted":  176,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  90.050299999999993,
+                                                    "min":  76.6437,
+                                                    "avg":  80.7265,
+                                                    "seats":  176,
+                                                    "applicants":  536,
+                                                    "admitted":  176,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย – กรมแพทย์ทหารอากาศ กองทัพอากาศ",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  72.5193,
+                                                    "min":  68.0964,
+                                                    "avg":  null,
+                                                    "seats":  30,
+                                                    "applicants":  676,
+                                                    "admitted":  30,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  65.8402,
+                                                    "min":  62.2408,
+                                                    "avg":  62.925,
+                                                    "seats":  30,
+                                                    "applicants":  591,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  76.8641,
+                                                    "min":  72.6618,
+                                                    "avg":  73.4272,
+                                                    "seats":  30,
+                                                    "applicants":  693,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  76.8814,
+                                                    "min":  72.7139,
+                                                    "avg":  73.5027,
+                                                    "seats":  30,
+                                                    "applicants":  471,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยเกษตรศาสตร์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  61.1152,
+                                                    "min":  56.8336,
+                                                    "avg":  57.8518,
+                                                    "seats":  31,
+                                                    "applicants":  1468,
+                                                    "admitted":  31,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  71.9324,
+                                                    "min":  67.109,
+                                                    "avg":  68.3129,
+                                                    "seats":  26,
+                                                    "applicants":  1337,
+                                                    "admitted":  26,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  72.369,
+                                                    "min":  67.5469,
+                                                    "avg":  68.3302,
+                                                    "seats":  28,
+                                                    "applicants":  773,
+                                                    "admitted":  28,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยเชียงใหม่",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  72.0234,
+                                                    "min":  64.3621,
+                                                    "avg":  null,
+                                                    "seats":  63,
+                                                    "applicants":  1143,
+                                                    "admitted":  63,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  65.7797,
+                                                    "min":  59.5382,
+                                                    "avg":  61.0806,
+                                                    "seats":  41,
+                                                    "applicants":  756,
+                                                    "admitted":  41,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  74.8976,
+                                                    "min":  69.4255,
+                                                    "avg":  70.431,
+                                                    "seats":  45,
+                                                    "applicants":  852,
+                                                    "admitted":  45,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  82.3891,
+                                                    "min":  68.9281,
+                                                    "avg":  71.1829,
+                                                    "seats":  41,
+                                                    "applicants":  591,
+                                                    "admitted":  41,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยเวสเทิร์น (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  53.4032,
+                                                    "min":  50.7549,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  31,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  50.9165,
+                                                    "min":  49.938,
+                                                    "avg":  50.4273,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  52.0848,
+                                                    "min":  52.0848,
+                                                    "avg":  52.0848,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  56.2725,
+                                                    "min":  50.4992,
+                                                    "avg":  52.6858,
+                                                    "seats":  10,
+                                                    "applicants":  45,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  68.5589,
+                                                    "min":  64.9946,
+                                                    "avg":  null,
+                                                    "seats":  20,
+                                                    "applicants":  916,
+                                                    "admitted":  20,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  62.8036,
+                                                    "min":  60.1989,
+                                                    "avg":  61.1425,
+                                                    "seats":  20,
+                                                    "applicants":  832,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  72.5761,
+                                                    "min":  69.8215,
+                                                    "avg":  70.6685,
+                                                    "seats":  31,
+                                                    "applicants":  766,
+                                                    "admitted":  31,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  71.7564,
+                                                    "min":  68.6651,
+                                                    "avg":  70.0211,
+                                                    "seats":  21,
+                                                    "applicants":  509,
+                                                    "admitted":  21,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยธรรมศาสตร์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  68.4076,
+                                                    "min":  66.2125,
+                                                    "avg":  null,
+                                                    "seats":  79,
+                                                    "applicants":  1173,
+                                                    "admitted":  79,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  62.9786,
+                                                    "min":  61.182,
+                                                    "avg":  61.8549,
+                                                    "seats":  70,
+                                                    "applicants":  1080,
+                                                    "admitted":  70,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  73.1636,
+                                                    "min":  71.5897,
+                                                    "avg":  72.287,
+                                                    "seats":  75,
+                                                    "applicants":  1120,
+                                                    "admitted":  75,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  76.1943,
+                                                    "min":  70.1696,
+                                                    "avg":  71.6566,
+                                                    "seats":  78,
+                                                    "applicants":  727,
+                                                    "admitted":  78,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยนเรศวร",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  73.5193,
+                                                    "min":  62.1322,
+                                                    "avg":  null,
+                                                    "seats":  30,
+                                                    "applicants":  1197,
+                                                    "admitted":  30,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  59.7478,
+                                                    "min":  56.1484,
+                                                    "avg":  57.1609,
+                                                    "seats":  30,
+                                                    "applicants":  876,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  71.8581,
+                                                    "min":  66.3655,
+                                                    "avg":  67.3722,
+                                                    "seats":  35,
+                                                    "applicants":  1126,
+                                                    "admitted":  35,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  67.9452,
+                                                    "min":  65.0787,
+                                                    "avg":  65.8414,
+                                                    "seats":  35,
+                                                    "applicants":  767,
+                                                    "admitted":  35,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  66.0531,
+                                                    "min":  62.7076,
+                                                    "avg":  null,
+                                                    "seats":  145,
+                                                    "applicants":  1611,
+                                                    "admitted":  145,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  61.3074,
+                                                    "min":  57.4686,
+                                                    "avg":  58.5725,
+                                                    "seats":  144,
+                                                    "applicants":  1450,
+                                                    "admitted":  144,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  70.707,
+                                                    "min":  67.2399,
+                                                    "avg":  68.5621,
+                                                    "seats":  140,
+                                                    "applicants":  1400,
+                                                    "admitted":  140,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  69.999,
+                                                    "min":  65.6817,
+                                                    "avg":  67.3191,
+                                                    "seats":  136,
+                                                    "applicants":  1039,
+                                                    "admitted":  136,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยสงขลานครินทร์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  71.1026,
+                                                    "min":  62.1983,
+                                                    "avg":  null,
+                                                    "seats":  56,
+                                                    "applicants":  1003,
+                                                    "admitted":  56,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  68.603,
+                                                    "min":  56.9391,
+                                                    "avg":  59.0842,
+                                                    "seats":  75,
+                                                    "applicants":  950,
+                                                    "admitted":  75,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  72.785,
+                                                    "min":  66.6816,
+                                                    "avg":  68.7907,
+                                                    "seats":  77,
+                                                    "applicants":  919,
+                                                    "admitted":  77,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  74.5679,
+                                                    "min":  66.104,
+                                                    "avg":  68.22,
+                                                    "seats":  66,
+                                                    "applicants":  675,
+                                                    "admitted":  66,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ มหาวิทยาลัยสยาม (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  56.8917,
+                                                    "min":  55.1729,
+                                                    "avg":  null,
+                                                    "seats":  15,
+                                                    "applicants":  140,
+                                                    "admitted":  15,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  51.9685,
+                                                    "min":  50.1205,
+                                                    "avg":  51.0528,
+                                                    "seats":  20,
+                                                    "applicants":  132,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  58.0886,
+                                                    "min":  53.0338,
+                                                    "avg":  55.3728,
+                                                    "seats":  20,
+                                                    "applicants":  94,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  56.3088,
+                                                    "min":  54.3981,
+                                                    "avg":  55.4899,
+                                                    "seats":  20,
+                                                    "applicants":  101,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  81.4714,
+                                                    "min":  68.3905,
+                                                    "avg":  null,
+                                                    "seats":  94,
+                                                    "applicants":  1068,
+                                                    "admitted":  94,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  72.5205,
+                                                    "min":  62.8418,
+                                                    "avg":  64.9681,
+                                                    "seats":  100,
+                                                    "applicants":  1119,
+                                                    "admitted":  100,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  85.5614,
+                                                    "min":  73.1708,
+                                                    "avg":  75.3464,
+                                                    "seats":  96,
+                                                    "applicants":  1339,
+                                                    "admitted":  96,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  81.4921,
+                                                    "min":  73.0866,
+                                                    "avg":  74.7752,
+                                                    "seats":  95,
+                                                    "applicants":  978,
+                                                    "admitted":  95,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์มหาวิทยาลัยบูรพา",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  62.3364,
+                                                    "min":  60.4962,
+                                                    "avg":  null,
+                                                    "seats":  56,
+                                                    "applicants":  915,
+                                                    "admitted":  56,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  61.4632,
+                                                    "min":  55.5081,
+                                                    "avg":  56.0789,
+                                                    "seats":  50,
+                                                    "applicants":  934,
+                                                    "admitted":  50,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  66.9679,
+                                                    "min":  64.5679,
+                                                    "avg":  65.295,
+                                                    "seats":  66,
+                                                    "applicants":  1025,
+                                                    "admitted":  66,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  67.6804,
+                                                    "min":  64.1527,
+                                                    "avg":  64.9696,
+                                                    "seats":  64,
+                                                    "applicants":  956,
+                                                    "admitted":  64,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์วชิรพยาบาล มหาวิทยาลัยนวมินทราธิราช",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  68.8995,
+                                                    "min":  65.9106,
+                                                    "avg":  null,
+                                                    "seats":  50,
+                                                    "applicants":  784,
+                                                    "admitted":  50,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  62.746,
+                                                    "min":  60.3766,
+                                                    "avg":  61.158,
+                                                    "seats":  50,
+                                                    "applicants":  758,
+                                                    "admitted":  50,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  72.9839,
+                                                    "min":  70.8053,
+                                                    "avg":  71.4885,
+                                                    "seats":  52,
+                                                    "applicants":  857,
+                                                    "admitted":  52,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  72.694,
+                                                    "min":  69.928,
+                                                    "avg":  71.1432,
+                                                    "seats":  59,
+                                                    "applicants":  658,
+                                                    "admitted":  59,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์วชิรพยาบาล มหาวิทยาลัยนวมินทราธิราช-โรงพยาบาลตากสิน สำนักการแพทย์กรุงเทพมหานคร",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  67.8095,
+                                                    "min":  65.398,
+                                                    "avg":  null,
+                                                    "seats":  20,
+                                                    "applicants":  472,
+                                                    "admitted":  20,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  60.9707,
+                                                    "min":  59.9672,
+                                                    "avg":  60.2151,
+                                                    "seats":  20,
+                                                    "applicants":  497,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  70.7782,
+                                                    "min":  70.2583,
+                                                    "avg":  70.5354,
+                                                    "seats":  20,
+                                                    "applicants":  586,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  69.9195,
+                                                    "min":  69.3451,
+                                                    "avg":  69.67,
+                                                    "seats":  20,
+                                                    "applicants":  428,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ศรีสวางควัฒน ราชวิทยาลัยจุฬาภรณ์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  62.2847,
+                                                    "min":  57.9712,
+                                                    "avg":  59.7142,
+                                                    "seats":  15,
+                                                    "applicants":  630,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  70.7342,
+                                                    "min":  69.4887,
+                                                    "avg":  70.0616,
+                                                    "seats":  14,
+                                                    "applicants":  612,
+                                                    "admitted":  14,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  70.9562,
+                                                    "min":  69.1122,
+                                                    "avg":  69.6079,
+                                                    "seats":  14,
+                                                    "applicants":  330,
+                                                    "admitted":  14,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "คณะแพทยศาสตร์ศิริราชพยาบาล มหาวิทยาลัยมหิดล",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  86.321,
+                                                    "min":  68.8425,
+                                                    "avg":  null,
+                                                    "seats":  198,
+                                                    "applicants":  1124,
+                                                    "admitted":  198,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  75.3419,
+                                                    "min":  63.3862,
+                                                    "avg":  66.1563,
+                                                    "seats":  196,
+                                                    "applicants":  1000,
+                                                    "admitted":  196,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  84.4246,
+                                                    "min":  73.9783,
+                                                    "avg":  76.6476,
+                                                    "seats":  203,
+                                                    "applicants":  1132,
+                                                    "admitted":  203,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  90.6363,
+                                                    "min":  74.1223,
+                                                    "avg":  77.3774,
+                                                    "seats":  167,
+                                                    "applicants":  846,
+                                                    "admitted":  167,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "วิทยาลัยแพทยศาสตร์ มหาวิทยาลัยรังสิต (โรงพยาบาลเลิดสิน) (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  59.0324,
+                                                    "min":  57.5908,
+                                                    "avg":  null,
+                                                    "seats":  13,
+                                                    "applicants":  228,
+                                                    "admitted":  13,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  54.0294,
+                                                    "min":  52.2436,
+                                                    "avg":  52.7971,
+                                                    "seats":  13,
+                                                    "applicants":  221,
+                                                    "admitted":  13,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  60.1126,
+                                                    "min":  58.903,
+                                                    "avg":  59.5962,
+                                                    "seats":  15,
+                                                    "applicants":  150,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  61.162,
+                                                    "min":  56.8267,
+                                                    "avg":  58.113,
+                                                    "seats":  28,
+                                                    "applicants":  210,
+                                                    "admitted":  28,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "วิทยาลัยแพทยศาสตร์ มหาวิทยาลัยรังสิต (โรงพยาบาลนพรัตนราชธานี) (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  58.837,
+                                                    "min":  56.8585,
+                                                    "avg":  null,
+                                                    "seats":  13,
+                                                    "applicants":  235,
+                                                    "admitted":  13,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  53.8463,
+                                                    "min":  51.981,
+                                                    "avg":  52.5137,
+                                                    "seats":  13,
+                                                    "applicants":  252,
+                                                    "admitted":  13,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  60.1187,
+                                                    "min":  57.703,
+                                                    "avg":  58.5288,
+                                                    "seats":  15,
+                                                    "applicants":  164,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  60.6791,
+                                                    "min":  56.4868,
+                                                    "avg":  57.501,
+                                                    "seats":  18,
+                                                    "applicants":  217,
+                                                    "admitted":  18,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "วิทยาลัยแพทยศาสตร์ มหาวิทยาลัยรังสิต (โรงพยาบาลราชวิถี) (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  62.1865,
+                                                    "min":  57.8912,
+                                                    "avg":  null,
+                                                    "seats":  40,
+                                                    "applicants":  300,
+                                                    "admitted":  40,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  56.0485,
+                                                    "min":  52.9736,
+                                                    "avg":  54.3647,
+                                                    "seats":  40,
+                                                    "applicants":  312,
+                                                    "admitted":  40,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  66.4552,
+                                                    "min":  60.1868,
+                                                    "avg":  62.178,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  63.9113,
+                                                    "min":  58.7349,
+                                                    "avg":  60.9452,
+                                                    "seats":  72,
+                                                    "applicants":  261,
+                                                    "admitted":  72,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "วิทยาลัยแพทยศาสตร์พระมงกุฎเกล้า** เพศชาย",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  65.3596,
+                                                    "min":  59.6403,
+                                                    "avg":  null,
+                                                    "seats":  65,
+                                                    "applicants":  501,
+                                                    "admitted":  65,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  62.6818,
+                                                    "min":  55.7572,
+                                                    "avg":  56.9619,
+                                                    "seats":  65,
+                                                    "applicants":  665,
+                                                    "admitted":  65,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  72.6387,
+                                                    "min":  65.1646,
+                                                    "avg":  66.8479,
+                                                    "seats":  65,
+                                                    "applicants":  690,
+                                                    "admitted":  65,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  78.1783,
+                                                    "min":  64.9036,
+                                                    "avg":  67.0776,
+                                                    "seats":  65,
+                                                    "applicants":  583,
+                                                    "admitted":  65,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "วิทยาลัยแพทยศาสตร์พระมงกุฎเกล้า** เพศหญิง",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  66.0096,
+                                                    "min":  61.5267,
+                                                    "avg":  null,
+                                                    "seats":  45,
+                                                    "applicants":  586,
+                                                    "admitted":  45,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  62.73,
+                                                    "min":  56.5181,
+                                                    "avg":  57.8509,
+                                                    "seats":  45,
+                                                    "applicants":  571,
+                                                    "admitted":  45,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  71.2884,
+                                                    "min":  66.257,
+                                                    "avg":  67.602,
+                                                    "seats":  45,
+                                                    "applicants":  605,
+                                                    "admitted":  45,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  72.1172,
+                                                    "min":  66.0027,
+                                                    "avg":  67.7554,
+                                                    "seats":  45,
+                                                    "applicants":  560,
+                                                    "admitted":  45,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "สำนักวิชาแพทยศาสตร์ มหาวิทยาลัยเทคโนโลยีสุรนารี",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  61.8871,
+                                                    "min":  60.9624,
+                                                    "avg":  null,
+                                                    "seats":  12,
+                                                    "applicants":  792,
+                                                    "admitted":  12,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  58.2856,
+                                                    "min":  55.961,
+                                                    "avg":  56.6421,
+                                                    "seats":  12,
+                                                    "applicants":  598,
+                                                    "admitted":  12,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  68.3425,
+                                                    "min":  65.8398,
+                                                    "avg":  66.3514,
+                                                    "seats":  12,
+                                                    "applicants":  646,
+                                                    "admitted":  12,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  65.6089,
+                                                    "min":  64.2611,
+                                                    "avg":  64.9793,
+                                                    "seats":  12,
+                                                    "applicants":  448,
+                                                    "admitted":  12,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "medicine",
+                         "name":  "สำนักวิชาแพทยศาสตร์ มหาวิทยาลัยแม่ฟ้าหลวง",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  62.097,
+                                                    "min":  61.1045,
+                                                    "avg":  null,
+                                                    "seats":  16,
+                                                    "applicants":  764,
+                                                    "admitted":  16,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  58.4132,
+                                                    "min":  56.0151,
+                                                    "avg":  56.37,
+                                                    "seats":  16,
+                                                    "applicants":  535,
+                                                    "admitted":  16,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  66.986,
+                                                    "min":  65.3364,
+                                                    "avg":  65.9289,
+                                                    "seats":  28,
+                                                    "applicants":  656,
+                                                    "admitted":  28,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  65.5913,
+                                                    "min":  64.3823,
+                                                    "avg":  64.9025,
+                                                    "seats":  16,
+                                                    "applicants":  537,
+                                                    "admitted":  16,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (สาขาวิชาเภสัชกรรมอุตสาหการ)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  68.4722,
+                                                    "min":  57.9226,
+                                                    "avg":  null,
+                                                    "seats":  93,
+                                                    "applicants":  786,
+                                                    "admitted":  93,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  70.6048,
+                                                    "min":  53.4607,
+                                                    "avg":  55.5249,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  78.6827,
+                                                    "min":  62.838,
+                                                    "avg":  64.6655,
+                                                    "seats":  86,
+                                                    "applicants":  896,
+                                                    "admitted":  86,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  72.4772,
+                                                    "min":  63.1658,
+                                                    "avg":  65.1478,
+                                                    "seats":  76,
+                                                    "applicants":  856,
+                                                    "admitted":  76,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (สาขาวิชาการบริบาลทางเภสัชกรรม)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  69.4586,
+                                                    "min":  59.5511,
+                                                    "avg":  null,
+                                                    "seats":  87,
+                                                    "applicants":  1178,
+                                                    "admitted":  87,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  61.9275,
+                                                    "min":  54.3957,
+                                                    "avg":  56.0628,
+                                                    "seats":  86,
+                                                    "applicants":  795,
+                                                    "admitted":  86,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  72.7689,
+                                                    "min":  64.1074,
+                                                    "avg":  65.7581,
+                                                    "seats":  88,
+                                                    "applicants":  964,
+                                                    "admitted":  88,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  70.4203,
+                                                    "min":  63.3449,
+                                                    "avg":  64.9482,
+                                                    "seats":  81,
+                                                    "applicants":  737,
+                                                    "admitted":  81,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยเชียงใหม่",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  62.4544,
+                                                    "min":  55.4487,
+                                                    "avg":  null,
+                                                    "seats":  130,
+                                                    "applicants":  1283,
+                                                    "admitted":  130,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  55.4283,
+                                                    "min":  51.2798,
+                                                    "avg":  52.5376,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  65.3288,
+                                                    "min":  59.0982,
+                                                    "avg":  60.5531,
+                                                    "seats":  100,
+                                                    "applicants":  1009,
+                                                    "admitted":  100,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  64.093,
+                                                    "min":  59.8587,
+                                                    "avg":  61.221,
+                                                    "seats":  95,
+                                                    "applicants":  1077,
+                                                    "admitted":  95,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยเวสเทิร์น (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2569":  {
+                                                    "max":  50.4905,
+                                                    "min":  46.5004,
+                                                    "avg":  48.3842,
+                                                    "seats":  20,
+                                                    "applicants":  26,
+                                                    "admitted":  11,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยขอนแก่น (หลักสูตรไทย)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  60.0311,
+                                                    "min":  52.2489,
+                                                    "avg":  54.1781,
+                                                    "seats":  15,
+                                                    "applicants":  359,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  67.3186,
+                                                    "min":  61.3029,
+                                                    "avg":  62.402,
+                                                    "seats":  23,
+                                                    "applicants":  436,
+                                                    "admitted":  23,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยขอนแก่น (หลักสูตรนานาชาติ)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  49.2015,
+                                                    "min":  46.8761,
+                                                    "avg":  47.6871,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยธรรมศาสตร์",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  61.7121,
+                                                    "min":  57.0547,
+                                                    "avg":  null,
+                                                    "seats":  30,
+                                                    "applicants":  839,
+                                                    "admitted":  30,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  54.5397,
+                                                    "min":  52.8818,
+                                                    "avg":  53.4069,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  62.8217,
+                                                    "min":  61.6502,
+                                                    "avg":  62.1789,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยบูรพา",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  56.9733,
+                                                    "min":  51.7064,
+                                                    "avg":  null,
+                                                    "seats":  100,
+                                                    "applicants":  486,
+                                                    "admitted":  100,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  51.9804,
+                                                    "min":  48.1282,
+                                                    "avg":  49.457,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  60.5018,
+                                                    "min":  54.6492,
+                                                    "avg":  56.2524,
+                                                    "seats":  80,
+                                                    "applicants":  525,
+                                                    "admitted":  80,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  61.5932,
+                                                    "min":  56.4449,
+                                                    "avg":  57.6826,
+                                                    "seats":  60,
+                                                    "applicants":  834,
+                                                    "admitted":  60,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยพายัพ (สถาบันเอกชน) (สาขาวิชาการบริบาลทางเภสัชกรรม)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  49.8562,
+                                                    "min":  43.126,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  24,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  46.8335,
+                                                    "min":  44.6393,
+                                                    "avg":  45.2217,
+                                                    "seats":  10,
+                                                    "applicants":  47,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  55.9783,
+                                                    "min":  47.9374,
+                                                    "avg":  50.9126,
+                                                    "seats":  10,
+                                                    "applicants":  47,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  54.5111,
+                                                    "min":  52.7206,
+                                                    "avg":  53.6218,
+                                                    "seats":  10,
+                                                    "applicants":  80,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยมหาสารคาม (สาขาวิชาการบริบาลทางเภสัชกรรม)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  58.0355,
+                                                    "min":  54.3881,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  215,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  51.2378,
+                                                    "min":  49.0772,
+                                                    "avg":  50.335,
+                                                    "seats":  10,
+                                                    "applicants":  162,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  60.6593,
+                                                    "min":  56.8871,
+                                                    "avg":  58.0772,
+                                                    "seats":  25,
+                                                    "applicants":  287,
+                                                    "admitted":  25,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  59.8282,
+                                                    "min":  56.1324,
+                                                    "avg":  57.3963,
+                                                    "seats":  50,
+                                                    "applicants":  476,
+                                                    "admitted":  50,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยมหิดล",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  68.954,
+                                                    "min":  57.898,
+                                                    "avg":  null,
+                                                    "seats":  90,
+                                                    "applicants":  1611,
+                                                    "admitted":  90,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  59.5768,
+                                                    "min":  53.7682,
+                                                    "avg":  55.2589,
+                                                    "seats":  70,
+                                                    "applicants":  1211,
+                                                    "admitted":  70,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  74.4896,
+                                                    "min":  62.943,
+                                                    "avg":  64.5637,
+                                                    "seats":  65,
+                                                    "applicants":  1236,
+                                                    "admitted":  65,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  67.4182,
+                                                    "min":  62.1292,
+                                                    "avg":  63.1473,
+                                                    "seats":  115,
+                                                    "applicants":  1296,
+                                                    "admitted":  115,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ (สาขาวิชาเภสัชกรรมอุตสาหการ)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  57.853,
+                                                    "min":  55.7672,
+                                                    "avg":  null,
+                                                    "seats":  20,
+                                                    "applicants":  370,
+                                                    "admitted":  20,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  52.272,
+                                                    "min":  50.4248,
+                                                    "avg":  51.0929,
+                                                    "seats":  20,
+                                                    "applicants":  202,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  61.9096,
+                                                    "min":  58.8807,
+                                                    "avg":  59.9657,
+                                                    "seats":  20,
+                                                    "applicants":  290,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ (สาขาวิชาการบริบาลทางเภสัชกรรม)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  57.416,
+                                                    "min":  56.4905,
+                                                    "avg":  null,
+                                                    "seats":  20,
+                                                    "applicants":  657,
+                                                    "admitted":  20,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  53.8271,
+                                                    "min":  51.4322,
+                                                    "avg":  52.5615,
+                                                    "seats":  20,
+                                                    "applicants":  350,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  61.6929,
+                                                    "min":  59.6369,
+                                                    "avg":  60.6122,
+                                                    "seats":  20,
+                                                    "applicants":  313,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยศิลปากร",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  53.3864,
+                                                    "min":  52.3015,
+                                                    "avg":  52.8291,
+                                                    "seats":  10,
+                                                    "applicants":  375,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  62.575,
+                                                    "min":  61.4287,
+                                                    "avg":  61.9125,
+                                                    "seats":  10,
+                                                    "applicants":  376,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยสงขลานครินทร์ (สาขาวิชาเภสัชกรรมอุตสาหการ)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  59.8806,
+                                                    "min":  53.6931,
+                                                    "avg":  null,
+                                                    "seats":  15,
+                                                    "applicants":  158,
+                                                    "admitted":  15,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  55.0314,
+                                                    "min":  50.3567,
+                                                    "avg":  51.6542,
+                                                    "seats":  15,
+                                                    "applicants":  183,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  62.9131,
+                                                    "min":  58.3518,
+                                                    "avg":  59.6713,
+                                                    "seats":  15,
+                                                    "applicants":  191,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยสงขลานครินทร์ (สาขาวิชาการบริบาลทางเภสัชกรรม)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  59.0851,
+                                                    "min":  54.9652,
+                                                    "avg":  null,
+                                                    "seats":  15,
+                                                    "applicants":  274,
+                                                    "admitted":  15,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  55.3361,
+                                                    "min":  51.7799,
+                                                    "avg":  52.927,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  65.5981,
+                                                    "min":  60.6981,
+                                                    "avg":  62.5255,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยสยาม (สถาบันเอกชน) (สาขาวิชาการบริบาลทางเภสัชกรรม)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  51.4571,
+                                                    "min":  43.9154,
+                                                    "avg":  null,
+                                                    "seats":  20,
+                                                    "applicants":  42,
+                                                    "admitted":  14,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  48.4125,
+                                                    "min":  43.0983,
+                                                    "avg":  44.8757,
+                                                    "seats":  15,
+                                                    "applicants":  55,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  54.2559,
+                                                    "min":  44.6124,
+                                                    "avg":  47.9715,
+                                                    "seats":  15,
+                                                    "applicants":  54,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยหัวเฉียวเฉลิมพระเกียรติ (สถาบันเอกชน)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  51.7189,
+                                                    "min":  49.593,
+                                                    "avg":  null,
+                                                    "seats":  15,
+                                                    "applicants":  48,
+                                                    "admitted":  15,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  47.1602,
+                                                    "min":  45.3451,
+                                                    "avg":  46.1694,
+                                                    "seats":  20,
+                                                    "applicants":  78,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  55.2255,
+                                                    "min":  51.0164,
+                                                    "avg":  52.7115,
+                                                    "seats":  20,
+                                                    "applicants":  71,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  56.3592,
+                                                    "min":  52.0141,
+                                                    "avg":  53.7453,
+                                                    "seats":  35,
+                                                    "applicants":  186,
+                                                    "admitted":  35,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยอุบลราชธานี (สาขาวิชาเภสัชกรรมอุตสาหการ)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2567":  {
+                                                    "max":  48.4259,
+                                                    "min":  47.1154,
+                                                    "avg":  47.9362,
+                                                    "seats":  10,
+                                                    "applicants":  80,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  57.698,
+                                                    "min":  56.3169,
+                                                    "avg":  56.9119,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  59.1444,
+                                                    "min":  55.7812,
+                                                    "avg":  57.2281,
+                                                    "seats":  10,
+                                                    "applicants":  263,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "pharmacy",
+                         "name":  "คณะเภสัชศาสตร์ มหาวิทยาลัยอุบลราชธานี (สาขาวิชาการบริบาลทางเภสัชกรรม)",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  58.476,
+                                                    "min":  53.7674,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  285,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  52.3908,
+                                                    "min":  49.6608,
+                                                    "avg":  50.5462,
+                                                    "seats":  10,
+                                                    "applicants":  172,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  59.6298,
+                                                    "min":  57.9188,
+                                                    "avg":  58.3864,
+                                                    "seats":  10,
+                                                    "applicants":  229,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  59.9482,
+                                                    "min":  57.9498,
+                                                    "avg":  59.1506,
+                                                    "seats":  10,
+                                                    "applicants":  278,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  66.4198,
+                                                    "min":  56.6941,
+                                                    "avg":  null,
+                                                    "seats":  105,
+                                                    "applicants":  878,
+                                                    "admitted":  105,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  65.152,
+                                                    "min":  52.0696,
+                                                    "avg":  54.1531,
+                                                    "seats":  105,
+                                                    "applicants":  700,
+                                                    "admitted":  105,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  77.9769,
+                                                    "min":  61.056,
+                                                    "avg":  63.0681,
+                                                    "seats":  105,
+                                                    "applicants":  768,
+                                                    "admitted":  105,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  74.2904,
+                                                    "min":  61.1963,
+                                                    "avg":  63.3672,
+                                                    "seats":  110,
+                                                    "applicants":  720,
+                                                    "admitted":  110,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยเกษตรศาสตร์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  61.9538,
+                                                    "min":  56.1614,
+                                                    "avg":  null,
+                                                    "seats":  35,
+                                                    "applicants":  575,
+                                                    "admitted":  35,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  57.8226,
+                                                    "min":  51.5012,
+                                                    "avg":  52.617,
+                                                    "seats":  35,
+                                                    "applicants":  413,
+                                                    "admitted":  35,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  68.4178,
+                                                    "min":  60.2242,
+                                                    "avg":  61.7804,
+                                                    "seats":  35,
+                                                    "applicants":  510,
+                                                    "admitted":  35,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  70.2824,
+                                                    "min":  60.5834,
+                                                    "avg":  62.0643,
+                                                    "seats":  34,
+                                                    "applicants":  491,
+                                                    "admitted":  34,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยเชียงใหม่",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  60.804,
+                                                    "min":  55.1042,
+                                                    "avg":  null,
+                                                    "seats":  20,
+                                                    "applicants":  489,
+                                                    "admitted":  20,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  51.9692,
+                                                    "min":  49.6499,
+                                                    "avg":  50.4677,
+                                                    "seats":  20,
+                                                    "applicants":  263,
+                                                    "admitted":  20,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  62.677,
+                                                    "min":  59.0096,
+                                                    "avg":  60.4711,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  66.4717,
+                                                    "min":  57.7548,
+                                                    "avg":  58.9691,
+                                                    "seats":  45,
+                                                    "applicants":  341,
+                                                    "admitted":  45,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยเทคโนโลยีมหานคร (สถาบันเอกชน)",
+                         "active2569":  false,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  53.0267,
+                                                    "min":  48.6398,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  38,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  49.277,
+                                                    "min":  43.8029,
+                                                    "avg":  45.9826,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  56.6037,
+                                                    "min":  50.2193,
+                                                    "avg":  53.4047,
+                                                    "seats":  10,
+                                                    "applicants":  48,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยเทคโนโลยีราชมงคลตะวันออก",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  53.9813,
+                                                    "min":  51.2897,
+                                                    "avg":  null,
+                                                    "seats":  22,
+                                                    "applicants":  111,
+                                                    "admitted":  22,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  49.7436,
+                                                    "min":  46.0243,
+                                                    "avg":  47.4717,
+                                                    "seats":  15,
+                                                    "applicants":  85,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  56.0825,
+                                                    "min":  52.9189,
+                                                    "avg":  54.2361,
+                                                    "seats":  15,
+                                                    "applicants":  88,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  57.4272,
+                                                    "min":  55.1537,
+                                                    "avg":  55.8288,
+                                                    "seats":  15,
+                                                    "applicants":  181,
+                                                    "admitted":  15,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยเทคโนโลยีราชมงคลศรีวิชัย",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  52.9209,
+                                                    "min":  47.9887,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  47,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  48.3458,
+                                                    "min":  44.1914,
+                                                    "avg":  45.7381,
+                                                    "seats":  10,
+                                                    "applicants":  61,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  56.2869,
+                                                    "min":  50.6428,
+                                                    "avg":  52.9166,
+                                                    "seats":  10,
+                                                    "applicants":  69,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  56.8378,
+                                                    "min":  54.0019,
+                                                    "avg":  55.1914,
+                                                    "seats":  10,
+                                                    "applicants":  141,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยเวสเทิร์น",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  42.6076,
+                                                    "min":  42.6076,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  2,
+                                                    "admitted":  1,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2568":  {
+                                                    "max":  40.6926,
+                                                    "min":  40.6926,
+                                                    "avg":  40.6926,
+                                                    "seats":  10,
+                                                    "applicants":  4,
+                                                    "admitted":  1,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  43.5405,
+                                                    "min":  43.5405,
+                                                    "avg":  43.5405,
+                                                    "seats":  10,
+                                                    "applicants":  10,
+                                                    "admitted":  2,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยขอนแก่น",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  59.8843,
+                                                    "min":  54.1701,
+                                                    "avg":  null,
+                                                    "seats":  30,
+                                                    "applicants":  357,
+                                                    "admitted":  30,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  52.0811,
+                                                    "min":  48.7493,
+                                                    "avg":  49.7853,
+                                                    "seats":  30,
+                                                    "applicants":  307,
+                                                    "admitted":  30,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  59.032,
+                                                    "min":  58.1057,
+                                                    "avg":  58.4842,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  59.6471,
+                                                    "min":  57.7374,
+                                                    "avg":  58.6863,
+                                                    "seats":  35,
+                                                    "applicants":  378,
+                                                    "admitted":  35,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยมหาสารคาม",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  56.2309,
+                                                    "min":  53.0313,
+                                                    "avg":  null,
+                                                    "seats":  10,
+                                                    "applicants":  141,
+                                                    "admitted":  10,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  48.5103,
+                                                    "min":  47.4128,
+                                                    "avg":  47.9984,
+                                                    "seats":  10,
+                                                    "applicants":  101,
+                                                    "admitted":  10,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  57.527,
+                                                    "min":  55.7829,
+                                                    "avg":  56.4404,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  57.6836,
+                                                    "min":  55.757,
+                                                    "avg":  56.49,
+                                                    "seats":  25,
+                                                    "applicants":  225,
+                                                    "admitted":  25,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยมหิดล",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  62.1295,
+                                                    "min":  55.5069,
+                                                    "avg":  null,
+                                                    "seats":  40,
+                                                    "applicants":  690,
+                                                    "admitted":  40,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  61.6666,
+                                                    "min":  50.7999,
+                                                    "avg":  51.8039,
+                                                    "seats":  45,
+                                                    "applicants":  602,
+                                                    "admitted":  45,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  63.3512,
+                                                    "min":  59.059,
+                                                    "avg":  60.1055,
+                                                    "seats":  50,
+                                                    "applicants":  653,
+                                                    "admitted":  50,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  71.0064,
+                                                    "min":  59.5238,
+                                                    "avg":  60.6675,
+                                                    "seats":  65,
+                                                    "applicants":  691,
+                                                    "admitted":  65,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     },
+                     {
+                         "type":  "veterinary",
+                         "name":  "คณะสัตวแพทยศาสตร์ มหาวิทยาลัยสงขลานครินทร์",
+                         "active2569":  true,
+                         "verified":  false,
+                         "years":  {
+                                       "2566":  {
+                                                    "max":  55.2153,
+                                                    "min":  53.2804,
+                                                    "avg":  null,
+                                                    "seats":  14,
+                                                    "applicants":  162,
+                                                    "admitted":  14,
+                                                    "source":  "mytcas"
+                                                },
+                                       "2567":  {
+                                                    "max":  52.4531,
+                                                    "min":  48.8725,
+                                                    "avg":  50.2852,
+                                                    "seats":  null,
+                                                    "applicants":  null,
+                                                    "admitted":  null,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2568":  {
+                                                    "max":  65.6033,
+                                                    "min":  56.938,
+                                                    "avg":  58.7373,
+                                                    "seats":  12,
+                                                    "applicants":  164,
+                                                    "admitted":  12,
+                                                    "source":  "cotmes-official"
+                                                },
+                                       "2569":  {
+                                                    "max":  61.7058,
+                                                    "min":  56.8511,
+                                                    "avg":  58.0248,
+                                                    "seats":  22,
+                                                    "applicants":  247,
+                                                    "admitted":  22,
+                                                    "source":  "cotmes-official"
+                                                }
+                                   }
+                     }
+                 ]
+}

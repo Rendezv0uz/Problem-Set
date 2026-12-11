@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>วางแผนคะแนน กสพท | คลังข้อสอบ</title>
+  <meta name="description" content="เลือกคณะแพทย์ ทันตะ สัตวแพทย์ เภสัช (กสพท) ดูคะแนนต่ำสุดย้อนหลัง และวางแผนคะแนนที่ต้องการในรอบที่ 3">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/planner.css">
+</head>
+<body data-layout="planner">
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="เส้นทาง">
+          <a href="index.html">หน้าแรก</a>
+          <span aria-hidden="true">/</span>
+          <span>วางแผนคะแนน กสพท</span>
+        </nav>
+        <h1>วางแผนคะแนน กสพท</h1>
+        <p class="lead">เลือกคณะที่อยากเข้า ดูว่าปีที่ผ่านมาใช้คะแนนเท่าไร แล้วตั้งเป้าคะแนนแต่ละวิชาของคุณเอง</p>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="pick-title">
+      <h2 class="section-title" id="pick-title">1. เลือกคณะ</h2>
+      <div class="pl-pick">
+        <label class="field">
+          <span class="field-label">① คณะ</span>
+          <select id="faculty-select"></select>
+        </label>
+        <label class="field">
+          <span class="field-label">② มหาวิทยาลัย</span>
+          <select id="program-select"></select>
+        </label>
+      </div>
+      <p class="muted pl-small" id="program-note" aria-live="polite"></p>
+    </section>
+
+    <section class="section container" aria-labelledby="rounds-title">
+      <h2 class="section-title" id="rounds-title">2. ช่องทางสมัคร (TCAS)</h2>
+      <div class="pl-rounds">
+        <article class="pl-round">
+          <span class="pl-round-no">รอบที่ 1</span>
+          <h3>Portfolio</h3>
+          <p>คัดเลือกจากแฟ้มสะสมผลงาน บางมหาวิทยาลัยเปิดรับ ตรวจเงื่อนไขของแต่ละคณะ</p>
+        </article>
+        <article class="pl-round">
+          <span class="pl-round-no">รอบที่ 2</span>
+          <h3>Quota</h3>
+          <p>โควตาตามพื้นที่หรือโครงการพิเศษ บางมหาวิทยาลัยเปิดรับ ตรวจเงื่อนไขของแต่ละคณะ</p>
+        </article>
+        <article class="pl-round pl-round-main">
+          <span class="pl-round-no">รอบที่ 3 · เราเน้นรอบนี้</span>
+          <h3>Admission (สอบ กสพท)</h3>
+          <p>ใช้คะแนน TPAT1 30% และ A-Level 70% ทุกหลักสูตรใช้สัดส่วนเดียวกัน</p>
+        </article>
+      </div>
+      <p class="muted pl-small">รายละเอียดรอบที่ 1 และ 2 ของแต่ละหลักสูตรแตกต่างกันในแต่ละปี ดูข้อมูลล่าสุดที่ <a href="https://www.mytcas.com/" target="_blank" rel="noopener">mytcas.com</a></p>
+    </section>
+
+    <section class="section container" aria-labelledby="history-title">
+      <h2 class="section-title" id="history-title">3. คะแนนย้อนหลัง รอบที่ 3</h2>
+      <p class="section-sub">คะแนนเต็ม 100 คะแนนต่ำสุดคือคะแนนของคนสุดท้ายที่ได้รับการคัดเลือก ปี 2566 เป็นต้นไปใช้ TPAT1 + A-Level</p>
+      <div id="history" class="pl-card" aria-live="polite"></div>
+    </section>
+
+    <section class="section container" aria-labelledby="plan-title">
+      <h2 class="section-title" id="plan-title">4. วางแผนคะแนนของคุณ</h2>
+      <div class="pl-plan">
+        <div class="pl-card">
+          <div class="pl-target">
+            <label class="field">
+              <span class="field-label">คะแนนรวมที่อยากได้ (เต็ม 100)</span>
+              <input type="number" id="target-input" min="0" max="100" step="0.01">
+            </label>
+            <button type="button" class="btn btn-soft btn-sm" id="reco-btn">ใช้ค่าที่แนะนำ</button>
+            <button type="button" class="btn btn-soft btn-sm" id="fill-btn">ตั้งทุกวิชาให้เท่ากับเป้า</button>
+          </div>
+          <p class="muted pl-small" id="target-hint"></p>
+          <div id="sliders" class="pl-sliders"></div>
+        </div>
+        <div class="pl-card pl-result" id="result" aria-live="polite"></div>
+      </div>
+      <p class="muted pl-small">คะแนนในหน้านี้เป็นการคำนวณเบื้องต้นจากสัดส่วนที่ประกาศ คะแนนจริงคำนวณโดย กสพท. และคะแนนของปีก่อนไม่ได้รับประกันผลของปีนี้ ข้อมูลทั้งหมดยังไม่ผ่านการตรวจยืนยัน (verified: false)</p>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/planner.js"></script>
+</body>
+</html>
