@@ -14,18 +14,37 @@
     "thai": "A-Level ภาษาไทย",
     "social": "A-Level สังคมศึกษา"
   },
+  "exams_en": {
+    "gpax": "GPAX",
+    "tgat": "TGAT General Aptitude",
+    "tpat2": "TPAT2 Fine and Applied Arts",
+    "tpat3": "TPAT3 Science, Technology and Engineering",
+    "tpat5": "TPAT5 Education",
+    "math1": "A-Level Applied Math 1",
+    "math2": "A-Level Applied Math 2",
+    "physics": "A-Level Physics",
+    "chemistry": "A-Level Chemistry",
+    "biology": "A-Level Biology",
+    "english": "A-Level English",
+    "thai": "A-Level Thai",
+    "social": "A-Level Social Studies"
+  },
   "universities": [
     {
       "id": "chula",
       "name": "จุฬาลงกรณ์มหาวิทยาลัย",
+      "name_en": "Chulalongkorn University",
       "faculties": [
         {
           "id": "eng",
           "name": "คณะวิศวกรรมศาสตร์",
+          "name_en": "Faculty of Engineering",
           "program": "วิศวกรรมศาสตร์ (ไม่ระบุสาขา)",
+          "program_en": "Engineering (no specific major)",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "tgat", "percent": 20 },
             { "exam": "tpat3", "percent": 30 },
@@ -36,10 +55,13 @@
         {
           "id": "sci",
           "name": "คณะวิทยาศาสตร์",
+          "name_en": "Faculty of Science",
           "program": "วิทยาศาสตร์ (ไม่ระบุสาขา)",
+          "program_en": "Science (no specific major)",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "tgat", "percent": 10 },
             { "exam": "math1", "percent": 30 },
@@ -51,10 +73,13 @@
         {
           "id": "econ",
           "name": "คณะเศรษฐศาสตร์",
+          "name_en": "Faculty of Economics",
           "program": "เศรษฐศาสตร์ (ภาคภาษาไทย)",
+          "program_en": "Economics (Thai program)",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "tgat", "percent": 30 },
             { "exam": "math1", "percent": 40 },
@@ -66,14 +91,18 @@
     {
       "id": "mahidol",
       "name": "มหาวิทยาลัยมหิดล",
+      "name_en": "Mahidol University",
       "faculties": [
         {
           "id": "pharm",
           "name": "คณะเภสัชศาสตร์",
+          "name_en": "Faculty of Pharmacy",
           "program": "เภสัชศาสตร์",
+          "program_en": "Pharmacy",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "tgat", "percent": 15 },
             { "exam": "math1", "percent": 15 },
@@ -85,10 +114,13 @@
         {
           "id": "ict",
           "name": "คณะเทคโนโลยีสารสนเทศและการสื่อสาร",
+          "name_en": "Faculty of Information and Communication Technology",
           "program": "เทคโนโลยีสารสนเทศ",
+          "program_en": "Information Technology",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "gpax", "percent": 20 },
             { "exam": "tgat", "percent": 30 },
@@ -101,14 +133,18 @@
     {
       "id": "ku",
       "name": "มหาวิทยาลัยเกษตรศาสตร์",
+      "name_en": "Kasetsart University",
       "faculties": [
         {
           "id": "eng",
           "name": "คณะวิศวกรรมศาสตร์",
+          "name_en": "Faculty of Engineering",
           "program": "วิศวกรรมคอมพิวเตอร์",
+          "program_en": "Computer Engineering",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "gpax", "percent": 10 },
             { "exam": "tpat3", "percent": 30 },
@@ -120,10 +156,13 @@
         {
           "id": "agro",
           "name": "คณะอุตสาหกรรมเกษตร",
+          "name_en": "Faculty of Agro-Industry",
           "program": "วิทยาศาสตร์และเทคโนโลยีการอาหาร",
+          "program_en": "Food Science and Technology",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "gpax", "percent": 20 },
             { "exam": "math2", "percent": 20 },
@@ -136,14 +175,18 @@
     {
       "id": "tu",
       "name": "มหาวิทยาลัยธรรมศาสตร์",
+      "name_en": "Thammasat University",
       "faculties": [
         {
           "id": "account",
           "name": "คณะพาณิชยศาสตร์และการบัญชี",
+          "name_en": "Faculty of Commerce and Accountancy",
           "program": "การบัญชี",
+          "program_en": "Accounting",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "tgat", "percent": 30 },
             { "exam": "math1", "percent": 30 },
@@ -156,14 +199,18 @@
     {
       "id": "cmu",
       "name": "มหาวิทยาลัยเชียงใหม่",
+      "name_en": "Chiang Mai University",
       "faculties": [
         {
           "id": "med-tech",
           "name": "คณะเทคนิคการแพทย์",
+          "name_en": "Faculty of Associated Medical Sciences",
           "program": "เทคนิคการแพทย์",
+          "program_en": "Medical Technology",
           "year": 2568,
           "verified": false,
           "source": "ข้อมูลตัวอย่างสำหรับทดสอบระบบ",
+          "source_en": "Sample data for testing",
           "weights": [
             { "exam": "tgat", "percent": 20 },
             { "exam": "math2", "percent": 15 },

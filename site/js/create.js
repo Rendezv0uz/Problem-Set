@@ -120,25 +120,25 @@ function renderTopics() {
     .map((t) => chip('topic', t.id, t.name, state.topics.includes(t.id), inScope.filter((p) => p.topics.includes(t.id)).length))
     .join('');
   const allChecked = currentSubject.topics.every((t) => state.topics.includes(t.id));
-  els.topicAll.textContent = allChecked ? 'ล้างทั้งหมด' : 'เลือกทั้งหมด';
+  els.topicAll.textContent = allChecked ? t('common.clearAll') : t('common.selectAll');
 }
 
 function problemHtml(problem, index, options = {}) {
   const topics = problem.topics.map(topicName).join(', ');
   const figure = problem.image && !options.hideFigure
-    ? `<figure class="q-figure"><img src="${problem.image}" alt="ภาพประกอบข้อ ${index}"></figure>`
+    ? `<figure class="q-figure"><img src="${problem.image}" alt="${t('create.figure', { n: index })}"></figure>`
     : '';
   const body = Array.isArray(problem.choices)
     ? `<ol class="q-choices">${problem.choices
         .map((c, k) => `<li><span class="q-choice-no">(${k + 1})</span><span>${richText(c)}</span></li>`)
         .join('')}</ol>`
-    : '<div class="q-written">ตอบ <span class="q-line"></span></div>';
+    : `<div class="q-written">${t('create.answerLine')} <span class="q-line"></span></div>`;
 
   return `
     <article class="q-item">
       <div class="q-head">
         <span class="q-no">${index}.</span>
-        <span class="q-src">${escapeHtml(originName(problem))} ${problem.year} · ข้อ ${problem.number} · ${escapeHtml(topics)}</span>
+        <span class="q-src">${escapeHtml(t('create.qSrc', { origin: originName(problem), year: problem.year, n: problem.number, topics }))}</span>
       </div>
       <div class="q-text">${richText(options.question ?? problem.question)}</div>
       ${figure}
@@ -163,10 +163,10 @@ function sheetQuestionsHtml() {
     let end = i;
     while (end + 1 < selection.length && splitContext(selection[end + 1].question)[0] === context) end += 1;
     if (context !== null && end > i) {
-      const figure = p.image ? `<figure class="q-figure"><img src="${p.image}" alt="ภาพประกอบข้อ ${i + 1}–${end + 1}"></figure>` : '';
+      const figure = p.image ? `<figure class="q-figure"><img src="${p.image}" alt="${t('create.figure', { n: `${i + 1}–${end + 1}` })}"></figure>` : '';
       parts.push(`
         <section class="q-context">
-          <p class="q-context-label">ใช้ตอบข้อ ${i + 1}–${end + 1}</p>
+          <p class="q-context-label">${t('create.useFor', { a: i + 1, b: end + 1 })}</p>
           <div class="q-text">${richText(context)}</div>
           ${figure}
         </section>`);
@@ -187,11 +187,11 @@ function answerText(problem) {
 function renderPreview(matchCount) {
   const n = selection.length;
   if (!state.tests.length || !state.topics.length) {
-    els.count.textContent = !state.tests.length ? 'เลือกข้อสอบอย่างน้อย 1 สนาม' : 'เลือกหัวข้ออย่างน้อย 1 หัวข้อ';
+    els.count.textContent = !state.tests.length ? t('create.needExam') : t('common.needTopic');
   } else if (state.limitOn && matchCount > 0) {
-    els.count.textContent = `สุ่มเลือก ${n} ข้อ จากทั้งหมด ${matchCount} ข้อที่ตรงเงื่อนไข`;
+    els.count.textContent = t('create.randomPicked', { n, m: matchCount });
   } else {
-    els.count.textContent = `พบ ${matchCount} ข้อที่ตรงเงื่อนไข`;
+    els.count.textContent = t('create.found', { m: matchCount });
   }
 
   els.download.disabled = n === 0;
@@ -201,7 +201,7 @@ function renderPreview(matchCount) {
     els.preview.innerHTML = `
       <div class="empty-state">
         ${icon('layers', 'icon-lg')}
-        <p>ยังไม่มีข้อสอบที่ตรงกับตัวกรอง ลองเพิ่มหัวข้อหรือขยายช่วงปี</p>
+        <p>${t('create.empty')}</p>
       </div>`;
     return;
   }
@@ -225,7 +225,7 @@ async function update() {
   els.limitRow.hidden = !state.limitOn;
   els.limitToggle.checked = state.limitOn;
   els.limitInput.max = Math.max(matches.length, 1);
-  els.limitMax.textContent = `จาก ${matches.length} ข้อ`;
+  els.limitMax.textContent = t('create.of', { n: matches.length });
 
   if (state.limitOn) {
     const count = Math.min(Math.max(parseInt(state.limit, 10) || 1, 1), matches.length);
@@ -275,9 +275,9 @@ async function loadSubject(subjectId, keepFilters, presetTests) {
 function buildSheet() {
   const sheet = document.createElement('div');
   sheet.className = 'pdf-sheet';
-  const title = state.title.trim() || `ชุดข้อสอบ ${currentSubject.name}`;
+  const title = state.title.trim() || t('create.defaultTitle', { name: currentSubject.name });
   const allTopics = currentSubject.topics.every((t) => state.topics.includes(t.id));
-  const topicLabel = allTopics ? 'ทุกหัวข้อ' : state.topics.map(topicName).join(', ');
+  const topicLabel = allTopics ? t('create.allTopics') : state.topics.map(topicName).join(', ');
   const sourceLabel =
     currentSubject.tests.length > 1
       ? state.tests.map(testName).join(', ')
@@ -289,14 +289,14 @@ function buildSheet() {
 
   sheet.innerHTML = `
     <header class="pdf-head">
-      <p class="pdf-brand">คลังข้อสอบ</p>
+      <p class="pdf-brand">${t('brand')}</p>
       <h1>${escapeHtml(title)}</h1>
-      <p class="pdf-meta">${escapeHtml(sourceLabel)} · ${escapeHtml(currentSubject.name)} · ปี ${state.yearFrom}–${state.yearTo} · ${selection.length} ข้อ</p>
-      <p class="pdf-meta">หัวข้อ: ${escapeHtml(topicLabel)}</p>
+      <p class="pdf-meta">${escapeHtml(t('create.meta', { source: sourceLabel, subject: currentSubject.name, from: state.yearFrom, to: state.yearTo, n: selection.length }))}</p>
+      <p class="pdf-meta">${escapeHtml(t('create.topicsLabel', { topics: topicLabel }))}</p>
     </header>
     <div class="pdf-questions">${sheetQuestionsHtml()}</div>
     <section class="pdf-answers">
-      <h2>เฉลย</h2>
+      <h2>${t('create.answers')}</h2>
       <p class="pdf-meta">${escapeHtml(title)}</p>
       <div class="pdf-answer-grid">${answers}</div>
     </section>`;
@@ -351,13 +351,13 @@ async function printPdf() {
 async function downloadPdf() {
   if (!selection.length) return;
   if (typeof html2pdf !== 'function') {
-    alert('ไม่สามารถโหลดตัวสร้าง PDF ได้ กรุณาตรวจสอบอินเทอร์เน็ตแล้วลองใหม่');
+    alert(t('create.pdfLoadFail'));
     return;
   }
 
   const label = els.downloadQuick.innerHTML;
   els.downloadQuick.disabled = true;
-  els.downloadQuick.innerHTML = 'กำลังสร้าง PDF…';
+  els.downloadQuick.innerHTML = t('create.making');
   document.body.classList.add('is-exporting');
 
   try {
@@ -395,7 +395,7 @@ async function downloadPdf() {
       .save(filename);
   } catch (error) {
     console.error(error);
-    alert('สร้าง PDF ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง');
+    alert(t('create.pdfFail'));
   } finally {
     document.body.classList.remove('is-exporting');
     els.downloadQuick.innerHTML = label;
@@ -474,7 +474,7 @@ function bindEvents() {
 (async () => {
   subjects = await Layout.init('create');
   if (!subjects.length) {
-    showError(els.preview, 'โหลดรายชื่อวิชาไม่สำเร็จ');
+    showError(els.preview, t('error.loadSubjects'));
     return;
   }
 

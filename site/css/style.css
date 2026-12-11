@@ -2245,6 +2245,35 @@ body.is-exporting {
   height: 0.32em;
 }
 
+.lp-hero .hero-actions {
+  align-items: center;
+  gap: 20px;
+}
+
+.lp-btn-goal {
+  padding: 16px 36px;
+  font-size: 1.15rem;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+.lp-btn-goal:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.34);
+}
+
+.lp-link-light {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(255, 255, 255, 0.35);
+}
+
+.lp-link-light:hover {
+  color: #fff;
+  text-decoration-color: #fff;
+}
+
 .lp-note {
   margin-top: 18px;
   font-size: 0.88rem;
@@ -2645,5 +2674,56 @@ body.is-exporting {
 
   .lp-cta {
     padding: 36px 20px;
+  }
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 12px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  min-width: 36px;
+  padding: 5px 9px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.lang-btn:hover {
+  color: #fff;
+}
+
+.lang-btn.is-active {
+  background: #fff;
+  color: var(--plum-800);
+  cursor: default;
+}
+
+.lang-sep {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 860px) {
+  .lang-switch {
+    margin-left: auto;
+  }
+
+  .nav-toggle {
+    margin-left: 10px;
   }
 }

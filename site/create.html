@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>สร้างชุดข้อสอบ | คลังข้อสอบ</title>
-  <meta name="description" content="เลือกวิชา หัวข้อ และช่วงปี แล้วดาวน์โหลดชุดข้อสอบเป็น PDF พร้อมเฉลย">
+  <title data-i18n="title.create">สร้างชุดข้อสอบ | คลังข้อสอบ</title>
+  <meta name="description" content="เลือกวิชา หัวข้อ และช่วงปี แล้วดาวน์โหลดชุดข้อสอบเป็น PDF พร้อมเฉลย" data-i18n-attr="content:desc.create">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,18 +18,18 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <nav class="crumbs" aria-label="เส้นทาง">
-          <a href="index.html">หน้าแรก</a>
+        <nav class="crumbs" aria-label="เส้นทาง" data-i18n-attr="aria-label:nav.crumbs">
+          <a href="index.html" data-i18n="nav.home">หน้าแรก</a>
           <span aria-hidden="true">/</span>
-          <span>สร้างชุดข้อสอบ</span>
+          <span data-i18n="create.title">สร้างชุดข้อสอบ</span>
         </nav>
         <div class="page-hero-row">
           <span class="page-hero-icon">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>
           </span>
           <div>
-            <h1>สร้างชุดข้อสอบ</h1>
-            <p class="lead">เลือกวิชา หัวข้อ และช่วงปี แล้วดาวน์โหลดเป็น PDF พร้อมเฉลยในหน้าสุดท้าย</p>
+            <h1 data-i18n="create.title">สร้างชุดข้อสอบ</h1>
+            <p class="lead" data-i18n="create.lead">เลือกวิชา หัวข้อ และช่วงปี แล้วดาวน์โหลดเป็น PDF พร้อมเฉลยในหน้าสุดท้าย</p>
           </div>
         </div>
       </div>
@@ -38,29 +38,29 @@
     <section class="section container builder">
       <form class="builder-panel" id="builder-form" onsubmit="return false">
         <label class="field">
-          <span class="field-label">วิชา</span>
+          <span class="field-label" data-i18n="field.subject">วิชา</span>
           <select id="subject-select"></select>
         </label>
 
         <div class="field" id="test-field" hidden>
-          <span class="field-label">ข้อสอบ <span class="muted">(เลือกได้หลายสนาม)</span></span>
+          <span class="field-label"><span data-i18n="field.exam">ข้อสอบ</span> <span class="muted" data-i18n="field.multiExam">(เลือกได้หลายสนาม)</span></span>
           <div class="chip-group" id="test-group"></div>
         </div>
 
         <div class="field">
           <div class="field-label-row">
-            <span class="field-label">หัวข้อ</span>
-            <button type="button" class="link-btn" id="topic-all">เลือกทั้งหมด</button>
+            <span class="field-label" data-i18n="field.topics">หัวข้อ</span>
+            <button type="button" class="link-btn" id="topic-all" data-i18n="common.selectAll">เลือกทั้งหมด</button>
           </div>
           <div class="chip-group" id="topic-group"></div>
         </div>
 
         <div class="field">
-          <span class="field-label">ช่วงปี</span>
+          <span class="field-label" data-i18n="field.years">ช่วงปี</span>
           <div class="range-row">
-            <select id="year-from" aria-label="ตั้งแต่ปี"></select>
-            <span>ถึง</span>
-            <select id="year-to" aria-label="ถึงปี"></select>
+            <select id="year-from" aria-label="ตั้งแต่ปี" data-i18n-attr="aria-label:field.yearFrom"></select>
+            <span data-i18n="field.to">ถึง</span>
+            <select id="year-to" aria-label="ถึงปี" data-i18n-attr="aria-label:field.yearTo"></select>
           </div>
         </div>
 
@@ -68,36 +68,36 @@
           <label class="switch">
             <input type="checkbox" id="limit-toggle">
             <span class="switch-ui" aria-hidden="true"></span>
-            <span>กำหนดจำนวนข้อ (สุ่มเลือก)</span>
+            <span data-i18n="create.limit">กำหนดจำนวนข้อ (สุ่มเลือก)</span>
           </label>
           <div class="limit-row" id="limit-row" hidden>
-            <input type="number" id="limit-input" min="1" value="10" inputmode="numeric" aria-label="จำนวนข้อ">
+            <input type="number" id="limit-input" min="1" value="10" inputmode="numeric" aria-label="จำนวนข้อ" data-i18n-attr="aria-label:create.limitAria">
             <span class="muted" id="limit-max"></span>
             <button type="button" class="btn btn-soft btn-sm" id="reshuffle">
               <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h4v4M4 20L20 4M20 16v4h-4M15 15l5 5M4 4l5 5"/></svg>
-              สุ่มใหม่
+              <span data-i18n="create.reshuffle">สุ่มใหม่</span>
             </button>
           </div>
         </div>
 
         <label class="field">
-          <span class="field-label">ชื่อชุดข้อสอบ <span class="muted">(ไม่บังคับ)</span></span>
-          <input type="text" id="set-title" maxlength="80" placeholder="เช่น ชุดฝึกเซต ก่อนสอบ">
+          <span class="field-label"><span data-i18n="create.setTitle">ชื่อชุดข้อสอบ</span> <span class="muted" data-i18n="create.optional">(ไม่บังคับ)</span></span>
+          <input type="text" id="set-title" maxlength="80" placeholder="เช่น ชุดฝึกเซต ก่อนสอบ" data-i18n-attr="placeholder:create.setTitlePlaceholder">
         </label>
       </form>
 
       <div class="builder-preview">
         <div class="preview-head">
           <div>
-            <h2>ตัวอย่างชุดข้อสอบ</h2>
-            <p class="muted" id="match-count" aria-live="polite">กำลังโหลด…</p>
+            <h2 data-i18n="create.preview">ตัวอย่างชุดข้อสอบ</h2>
+            <p class="muted" id="match-count" aria-live="polite" data-i18n="common.loading">กำลังโหลด…</p>
           </div>
           <div class="download-actions">
             <button type="button" class="btn btn-primary" id="download-btn" disabled>
               <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg>
-              ดาวน์โหลด PDF
+              <span data-i18n="create.download">ดาวน์โหลด PDF</span>
             </button>
-            <p class="download-hint muted">เลือก “บันทึกเป็น PDF” ในหน้าต่างที่เปิดขึ้น · <button type="button" class="link-btn" id="download-quick" disabled>ดาวน์โหลดด่วน (ไฟล์ภาพ)</button></p>
+            <p class="download-hint muted"><span data-i18n="create.hint">เลือก “บันทึกเป็น PDF” ในหน้าต่างที่เปิดขึ้น · </span><button type="button" class="link-btn" id="download-quick" disabled data-i18n="create.quick">ดาวน์โหลดด่วน (ไฟล์ภาพ)</button></p>
           </div>
         </div>
         <div class="preview-list" id="preview-list"></div>
@@ -107,11 +107,13 @@
 
   <div class="print-root" id="print-root" aria-hidden="true"></div>
 
-  <footer id="site-footer" class="site-footer"></footer>
 
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script defer src="js/lang/th.js"></script>
+  <script defer src="js/lang/en.js"></script>
+  <script defer src="js/i18n.js"></script>
   <script defer src="js/data.js"></script>
   <script defer src="js/common.js"></script>
   <script defer src="js/create.js"></script>

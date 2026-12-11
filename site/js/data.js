@@ -37,12 +37,12 @@ const DataStore = (() => {
     if (!cache.has(path)) {
       const request = fetch(BASE + path).then((res) => {
         if (!res.ok) {
-          const error = new Error(`โหลดข้อมูล ${path} ไม่สำเร็จ (${res.status})`);
+          const error = new Error(t('error.loadData', { path, status: res.status }));
           error.status = res.status;
           throw error;
         }
         return res.json();
-      }).then((data) => (path === 'subjects.json' ? normalizeSubjects(data) : data));
+      }).then((data) => I18n.localize(data)).then((data) => (path === 'subjects.json' ? normalizeSubjects(data) : data));
       request.catch(() => cache.delete(path));
       cache.set(path, request);
     }

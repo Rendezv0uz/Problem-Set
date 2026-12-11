@@ -19,7 +19,7 @@ function renderSubjects(subjects) {
 (async () => {
   const subjects = await Layout.init('exams');
   if (!subjects.length) {
-    showError(document.getElementById('subject-grid'), 'โหลดรายชื่อวิชาไม่สำเร็จ');
+    showError(document.getElementById('subject-grid'), t('error.loadSubjects'));
     return;
   }
   renderSubjects(subjects);
